@@ -8,7 +8,8 @@ ocupacao, coeficiente de aproveitamento, permeabilidade. Nunca identificacao.
 
 Esta varredura recusa, em qualquer arquivo de texto do diretorio, os padroes
 de FORMATO que estao em PADROES — CPF, CNPJ, e-mail, telefone, CEP,
-matricula e inscricao, e os identificadores de processo municipal. A
+matricula e inscricao, os identificadores de processo municipal e o numero
+unico de processo JUDICIAL do CNJ (CC-60). A
 contagem nao vai escrita aqui: ela e impressa a cada execucao a partir de
 PADROES, porque este docstring ja listava seis quando eram onze.
 
@@ -36,7 +37,15 @@ o que nao olhou diz mais do que mediu:
     le a ARVORE de trabalho, nao o HISTORICO: commit orfao nao e lido
 
 Falso positivo se resolve com o allowlist explicito (--allow), nunca
-afrouxando o padrao.
+afrouxando o padrao. UMA EXCECAO, decidida pelo titular (CC-57, 2026-12-03):
+o telefone era o unico dos padroes que julgava DIGITO NU, sem palavra-chave,
+pontuacao ou estrutura, e por isso colidia com todo identificador numerico do
+ecossistema (o id de run do GitHub de 11 digitos com o 3o digito 9 bloqueou um
+recibo em 2026-12-02). Ele passou a exigir pontuacao/separador, o prefixo +55
+ou uma palavra-chave proxima. A TROCA, escrita aqui e nao so no codigo: um
+telefone NU, sem rotulo e sem pontuacao, deixa de ser pego -- num repositorio
+publico ele e indistinguivel de um id, e um falso positivo garantido foi
+trocado por um falso negativo improvavel.
 
 Uso:
     genome_privacy_check.py [--root DIR] [--allow REGEX ...]
@@ -83,6 +92,15 @@ import varredura
 #:
 #: O VALOR NUNCA E IMPRESSO, pela mesma razao que vale para os outros: o log da
 #: CI tambem e publico.
+#:
+#: TELEFONE (CC-57, 2026-12-03): os outros dez padroes exigem palavra-chave,
+#: pontuacao ou estrutura; o telefone era o unico que julgava digito nu, e um
+#: numero de 11 digitos com o 3o digito 9 casava sempre -- todo id de run do
+#: GitHub entre 46.900.000.000 e 47.000.000.000, e de novo a partir de
+#: 47.900.000.000. Agora ele exige uma de tres coisas: pontuacao ou separador,
+#: o prefixo +55, ou palavra-chave proxima (tel, fone, telefone, celular,
+#: whatsapp, zap). O padrao antigo fica abaixo, so para a mutacao.
+TELEFONE_ATE_CC57 = r"(?:\+55[\s-]?)?\(?\b\d{2}\)?[\s-]?9?\d{4}[\s-]?\d{4}\b"
 PADROES = {
     "contador de protocolo municipal": re.compile(
         r"(?i)\b(?:contador|protocolo)\D{0,12}\d{5,8}\b"),
@@ -93,9 +111,27 @@ PADROES = {
     "CPF sem pontuacao": re.compile(r"(?i)\bcpf\D{0,10}\d{11}\b"),
     "CNPJ": re.compile(r"\b\d{2}\.\d{3}\.\d{3}/\d{4}-\d{2}\b"),
     "e-mail": re.compile(r"\b[A-Za-z0-9._%+-]+@[A-Za-z0-9.-]+\.[A-Za-z]{2,}\b"),
-    "telefone BR": re.compile(r"(?:\+55[\s-]?)?\(?\b\d{2}\)?[\s-]?9?\d{4}[\s-]?\d{4}\b"),
+    "telefone BR": re.compile(
+        r"(?i)"
+        r"\+55[\s-]?\(?\d{2}\)?[\s-]?9?\d{4}[\s-]?\d{4}\b"     # prefixo internacional
+        r"|\(\d{2}\)[\s-]?9?\d{4}[\s-]?\d{4}\b"                 # DDD entre parenteses
+        r"|\b\d{2}[\s-]9?\d{4}[\s-]?\d{4}\b"                    # separador depois do DDD
+        r"|\b\d{2}9?\d{4}[\s-]\d{4}\b"                          # separador antes dos 4 finais
+        r"|\b(?:tel|telefone|fone|celular|cel|whats(?:app)?|zap)\b\D{0,15}"
+        r"\(?\d{2}\)?[\s-]?9?\d{4}[\s-]?\d{4}\b"),              # rotulado por palavra-chave
     "matricula/inscricao imobiliaria": re.compile(r"(?i)\b(matr[ií]cula|inscri[çc][ãa]o\s+(?:imobili[áa]ria|cadastral))\D{0,10}\d"),
     "CEP": re.compile(r"\b\d{5}-\d{3}\b"),
+    #: PROCESSO JUDICIAL no numero unico do CNJ (Res. CNJ 65/2008), CC-60,
+    #: 2026-12-06. O docstring cobria processo MUNICIPAL; o judicial nunca teve
+    #: padrao, e o CC-16 ja pedia a varredura por ele em 22/11. Caso real que o
+    #: trouxe: o numero do processo EMBUTIDO num identificador interno feito
+    #: para viajar entre sistemas -- nenhum dos onze o pegava. Duas formas:
+    #: a formatada NNNNNNN-DD.AAAA.J.TR.OOOO (casa sempre, inclusive dentro de
+    #: um id), e os 20 digitos corridos so com palavra-chave perto (processo,
+    #: autos, cnj), porque 20 digitos nus colidiriam com id de maquina.
+    "processo judicial CNJ": re.compile(
+        r"\b\d{7}-\d{2}\.\d{4}\.\d\.\d{2}\.\d{4}\b"
+        r"|(?i:\b(?:processo|autos|cnj)\b)\D{0,15}\b\d{20}\b"),
 }
 
 #: DOMINIOS DO ECOSSISTEMA que o padrao de e-mail le como endereco, e nao sao.

@@ -456,18 +456,6 @@
     }
   },
   {
-    "id": "PRF-0288",
-    "mechanism": {
-      "commit": "885e42c",
-      "content_hash": "e39d919bd0d4541461d7cf5a3f418b2a48480c057b7f824375ec268749f27a2c",
-      "paths": [
-        "backend/juridicotech/modules/previsoes_processo.py",
-        "backend/tests/test_previsoes_processo.py"
-      ],
-      "repo": "JURIDICO-TECH"
-    }
-  },
-  {
     "id": "PRF-0293",
     "mechanism": {
       "commit": "0c3b6e7",
@@ -534,18 +522,6 @@
       "paths": [
         "cv-backend-core/app/services/kanban_runtime.py",
         "cv-backend-core/tests/test_papel_fora_do_kanban.py"
-      ],
-      "repo": "LICEU_6.0_CONSTRUTORA_VIRTUAL"
-    }
-  },
-  {
-    "id": "PRF-0388",
-    "mechanism": {
-      "commit": "14815ad",
-      "content_hash": "44138c742370312a817bae47fe848647dafdf9332af63341d192947e4df10436",
-      "paths": [
-        "cv-backend-core/app/services/authority_control_plane.py",
-        "infra/laboratorio/prova_k06_a_recusa_real.py"
       ],
       "repo": "LICEU_6.0_CONSTRUTORA_VIRTUAL"
     }
@@ -623,20 +599,6 @@
     }
   },
   {
-    "id": "PRF-0409",
-    "mechanism": {
-      "commit": "c60ab6a",
-      "content_hash": "4b3c42f4efbc89f6c27c8f4c3bdf079c249f7de86e3637417f090ac7a46adc5c",
-      "paths": [
-        "infra/authority/sonda_identidade.py",
-        "infra/laboratorio/compose.yml",
-        "infra/laboratorio/lab.sh",
-        "infra/laboratorio/prova_e_testemunha.py"
-      ],
-      "repo": "LICEU_6.0_CONSTRUTORA_VIRTUAL"
-    }
-  },
-  {
     "id": "PRF-0410",
     "mechanism": {
       "commit": "a0012f3",
@@ -661,21 +623,6 @@
     }
   },
   {
-    "id": "PRF-0428",
-    "mechanism": {
-      "commit": "14815ad",
-      "content_hash": "a8b22b14a2d671a3e58fcca51562e2826943fba2bab1812098f3e0547c3408cf",
-      "paths": [
-        "cv-backend-core/app/main.py",
-        "cv-backend-core/app/services/arrival_census.py",
-        "cv-backend-core/app/models/arrival_census.py",
-        "infra/laboratorio/lab.sh",
-        "infra/laboratorio/prova_censo_linha_de_base.py"
-      ],
-      "repo": "LICEU_6.0_CONSTRUTORA_VIRTUAL"
-    }
-  },
-  {
     "id": "PRF-0429",
     "mechanism": {
       "commit": "c4390b4",
@@ -684,33 +631,6 @@
         "cv-backend-core/app/main.py",
         "cv-backend-core/app/services/authority_control_plane.py",
         "cv-backend-core/tests/test_testemunha_nao_declara_o_que_viu.py"
-      ],
-      "repo": "LICEU_6.0_CONSTRUTORA_VIRTUAL"
-    }
-  },
-  {
-    "id": "PRF-0430",
-    "mechanism": {
-      "commit": "c4390b4",
-      "content_hash": "85338364bfaabdc02adfda1659ef6ea576f04885cb4da9ccc2f5031e3157b2fb",
-      "paths": [
-        "cv-backend-core/app/main.py",
-        "cv-backend-core/app/models/authority_replica.py",
-        "cv-backend-core/app/services/authority_replica.py",
-        "infra/laboratorio/compose.yml",
-        "infra/laboratorio/prova_f_a_linha_sobrevive.py"
-      ],
-      "repo": "LICEU_6.0_CONSTRUTORA_VIRTUAL"
-    }
-  },
-  {
-    "id": "PRF-0431",
-    "mechanism": {
-      "commit": "14815ad",
-      "content_hash": "22e5236f500090dcc87a3fb853e309196d8a617b2c9d1908dd1fee25bf61a379",
-      "paths": [
-        "cv-backend-core/app/main.py",
-        "infra/laboratorio/prova_censo_linha_de_base.py"
       ],
       "repo": "LICEU_6.0_CONSTRUTORA_VIRTUAL"
     }
@@ -728,22 +648,6 @@
     }
   },
   {
-    "id": "PRF-0433",
-    "mechanism": {
-      "commit": "c4390b4",
-      "content_hash": "29a50f637135a316ee61b0a3d8437f0e23ba231985c425abaef1950e2eea2ce6",
-      "paths": [
-        "cv-backend-core/.github_ci_bootstrap_postgres.py",
-        "cv-backend-core/app/main.py",
-        "cv-backend-core/app/models/arrival_census.py",
-        "cv-backend-core/app/models/authority.py",
-        "cv-backend-core/app/models/orchestration.py",
-        "infra/backup/backup_core_db.sh"
-      ],
-      "repo": "LICEU_6.0_CONSTRUTORA_VIRTUAL"
-    }
-  },
-  {
     "id": "PRF-0434",
     "mechanism": {
       "commit": "c4390b4",
@@ -752,19 +656,6 @@
         "cv-backend-core/app/services/bootstrap_guard.py",
         "cv-backend-core/app/main.py",
         "cv-backend-core/tests/test_bootstrap_tabela_alheia.py"
-      ],
-      "repo": "LICEU_6.0_CONSTRUTORA_VIRTUAL"
-    }
-  },
-  {
-    "id": "PRF-0435",
-    "mechanism": {
-      "commit": "c4390b4",
-      "content_hash": "606a04d68e66599d7a8f1a341a3289d4b9c6eceaa0420529c5b461aea3e903f9",
-      "paths": [
-        "cv-backend-core/tools/g5_bootstrap_collision.py",
-        "cv-backend-core/app/services/bootstrap_guard.py",
-        "cv-backend-core/app/main.py"
       ],
       "repo": "LICEU_6.0_CONSTRUTORA_VIRTUAL"
     }
@@ -1015,6 +906,166 @@
         "backend/tests/test_previsoes_processo.py"
       ],
       "reexecuted_at": "2026-12-01",
+      "repo": "JURIDICO-TECH"
+    }
+  },
+  {
+    "id": "PRF-0535",
+    "mechanism": {
+      "attested_by": "recibo de LABORATORIO docs/evidence/2026-12-02-gx03-laboratorio-oito-provas.json: rodada local, execucao NAO atestada por terceiro; artefatos gravados em 3ab0b46 com sha256",
+      "commit": "3ab0b462724691533a0baba12f024bbe5a02d42f",
+      "content_hash": "a8b22b14a2d671a3e58fcca51562e2826943fba2bab1812098f3e0547c3408cf",
+      "paths": [
+        "cv-backend-core/app/main.py",
+        "cv-backend-core/app/services/arrival_census.py",
+        "cv-backend-core/app/models/arrival_census.py",
+        "infra/laboratorio/lab.sh",
+        "infra/laboratorio/prova_censo_linha_de_base.py"
+      ],
+      "reexecuted_at": "2026-12-02",
+      "repo": "LICEU_6.0_CONSTRUTORA_VIRTUAL"
+    }
+  },
+  {
+    "id": "PRF-0536",
+    "mechanism": {
+      "attested_by": "recibo de LABORATORIO docs/evidence/2026-12-02-gx03-laboratorio-oito-provas.json: rodada local, execucao NAO atestada por terceiro; artefatos gravados em 3ab0b46 com sha256",
+      "commit": "3ab0b462724691533a0baba12f024bbe5a02d42f",
+      "content_hash": "a8b22b14a2d671a3e58fcca51562e2826943fba2bab1812098f3e0547c3408cf",
+      "paths": [
+        "cv-backend-core/app/main.py",
+        "cv-backend-core/app/services/arrival_census.py",
+        "cv-backend-core/app/models/arrival_census.py",
+        "infra/laboratorio/lab.sh",
+        "infra/laboratorio/prova_censo_linha_de_base.py"
+      ],
+      "reexecuted_at": "2026-12-02",
+      "repo": "LICEU_6.0_CONSTRUTORA_VIRTUAL"
+    }
+  },
+  {
+    "id": "PRF-0537",
+    "mechanism": {
+      "attested_by": "recibo de LABORATORIO docs/evidence/2026-12-02-gx03-laboratorio-oito-provas.json: rodada local, execucao NAO atestada por terceiro; artefatos gravados em 3ab0b46 com sha256",
+      "commit": "3ab0b462724691533a0baba12f024bbe5a02d42f",
+      "content_hash": "a8b22b14a2d671a3e58fcca51562e2826943fba2bab1812098f3e0547c3408cf",
+      "paths": [
+        "cv-backend-core/app/main.py",
+        "cv-backend-core/app/services/arrival_census.py",
+        "cv-backend-core/app/models/arrival_census.py",
+        "infra/laboratorio/lab.sh",
+        "infra/laboratorio/prova_censo_linha_de_base.py"
+      ],
+      "reexecuted_at": "2026-12-02",
+      "repo": "LICEU_6.0_CONSTRUTORA_VIRTUAL"
+    }
+  },
+  {
+    "id": "PRF-0538",
+    "mechanism": {
+      "attested_by": "recibo de LABORATORIO docs/evidence/2026-12-02-gx03-laboratorio-oito-provas.json: rodada local, execucao NAO atestada por terceiro; artefatos gravados em 3ab0b46 com sha256",
+      "commit": "3ab0b462724691533a0baba12f024bbe5a02d42f",
+      "content_hash": "22e5236f500090dcc87a3fb853e309196d8a617b2c9d1908dd1fee25bf61a379",
+      "paths": [
+        "cv-backend-core/app/main.py",
+        "infra/laboratorio/prova_censo_linha_de_base.py"
+      ],
+      "reexecuted_at": "2026-12-02",
+      "repo": "LICEU_6.0_CONSTRUTORA_VIRTUAL"
+    }
+  },
+  {
+    "id": "PRF-0539",
+    "mechanism": {
+      "attested_by": "recibo de LABORATORIO docs/evidence/2026-12-02-gx03-laboratorio-oito-provas.json: rodada local, execucao NAO atestada por terceiro; artefatos gravados em 3ab0b46 com sha256",
+      "commit": "3ab0b462724691533a0baba12f024bbe5a02d42f",
+      "content_hash": "f2f40d3e58374d137c7c38112e14ee4e98a8fa10e8af07170cb8f873aa6f4dea",
+      "paths": [
+        "cv-backend-core/app/services/authority_control_plane.py",
+        "infra/laboratorio/prova_k06_a_recusa_real.py"
+      ],
+      "reexecuted_at": "2026-12-02",
+      "repo": "LICEU_6.0_CONSTRUTORA_VIRTUAL"
+    }
+  },
+  {
+    "id": "PRF-0540",
+    "mechanism": {
+      "attested_by": "recibo de LABORATORIO docs/evidence/2026-12-02-gx03-laboratorio-oito-provas.json: rodada local, execucao NAO atestada por terceiro; artefatos gravados em 3ab0b46 com sha256",
+      "commit": "3ab0b462724691533a0baba12f024bbe5a02d42f",
+      "content_hash": "4b3c42f4efbc89f6c27c8f4c3bdf079c249f7de86e3637417f090ac7a46adc5c",
+      "paths": [
+        "infra/authority/sonda_identidade.py",
+        "infra/laboratorio/compose.yml",
+        "infra/laboratorio/lab.sh",
+        "infra/laboratorio/prova_e_testemunha.py"
+      ],
+      "reexecuted_at": "2026-12-02",
+      "repo": "LICEU_6.0_CONSTRUTORA_VIRTUAL"
+    }
+  },
+  {
+    "id": "PRF-0541",
+    "mechanism": {
+      "attested_by": "recibo de LABORATORIO docs/evidence/2026-12-02-gx03-laboratorio-oito-provas.json: rodada local, execucao NAO atestada por terceiro; artefatos gravados em 3ab0b46 com sha256",
+      "commit": "3ab0b462724691533a0baba12f024bbe5a02d42f",
+      "content_hash": "85338364bfaabdc02adfda1659ef6ea576f04885cb4da9ccc2f5031e3157b2fb",
+      "paths": [
+        "cv-backend-core/app/main.py",
+        "cv-backend-core/app/models/authority_replica.py",
+        "cv-backend-core/app/services/authority_replica.py",
+        "infra/laboratorio/compose.yml",
+        "infra/laboratorio/prova_f_a_linha_sobrevive.py"
+      ],
+      "reexecuted_at": "2026-12-02",
+      "repo": "LICEU_6.0_CONSTRUTORA_VIRTUAL"
+    }
+  },
+  {
+    "id": "PRF-0542",
+    "mechanism": {
+      "attested_by": "recibo de LABORATORIO docs/evidence/2026-12-02-gx03-laboratorio-oito-provas.json: rodada local, execucao NAO atestada por terceiro; artefatos gravados em 3ab0b46 com sha256",
+      "commit": "3ab0b462724691533a0baba12f024bbe5a02d42f",
+      "content_hash": "f85387fddd91bc7d81e3ea87cb5d40acb102693ec7a50f01d70f5c1b67d0725c",
+      "paths": [
+        "cv-backend-core/.github_ci_bootstrap_postgres.py",
+        "cv-backend-core/app/main.py",
+        "cv-backend-core/app/models/arrival_census.py",
+        "cv-backend-core/app/models/authority.py",
+        "cv-backend-core/app/models/orchestration.py",
+        "infra/backup/backup_core_db.sh",
+        "infra/laboratorio/prova_pg16_bootstrap_backup.sh"
+      ],
+      "reexecuted_at": "2026-12-02",
+      "repo": "LICEU_6.0_CONSTRUTORA_VIRTUAL"
+    }
+  },
+  {
+    "id": "PRF-0543",
+    "mechanism": {
+      "attested_by": "GitHub Actions run 47000459835, job 143891357674, repositorio laverssiera/LICEU_6.0_CONSTRUTORA_VIRTUAL, head 61f03dd: passo 'Snapshot before / real bootstrap / snapshot after' success (G5 PASS: foreign table refused before any DDL)",
+      "commit": "61f03dd797e6728b0072f9f50d4f037a83e153dc",
+      "content_hash": "606a04d68e66599d7a8f1a341a3289d4b9c6eceaa0420529c5b461aea3e903f9",
+      "paths": [
+        "cv-backend-core/tools/g5_bootstrap_collision.py",
+        "cv-backend-core/app/services/bootstrap_guard.py",
+        "cv-backend-core/app/main.py"
+      ],
+      "reexecuted_at": "2026-12-03",
+      "repo": "LICEU_6.0_CONSTRUTORA_VIRTUAL"
+    }
+  },
+  {
+    "id": "PRF-0550",
+    "mechanism": {
+      "attested_by": "GitHub Actions run 46706828738, job 142855157584, repositorio laverssiera/JURIDICO-TECH, head b7dc7d7: passo 'PRF-0289 o selo separa derivar de registrar' success (1 passed in 0.08s)",
+      "commit": "b7dc7d71756038a7f56343a5b636aa488d25a981",
+      "content_hash": "5792ddd291bc55ed6a583c26bcded4d7e4dd44e2194ab2eb74d6938a303852ec",
+      "paths": [
+        "backend/juridicotech/modules/previsoes_processo.py",
+        "backend/tests/test_previsoes_processo.py"
+      ],
+      "reexecuted_at": "2026-12-06",
       "repo": "JURIDICO-TECH"
     }
   }
