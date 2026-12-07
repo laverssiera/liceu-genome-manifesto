@@ -445,34 +445,6 @@
     }
   },
   {
-    "id": "PRF-0282",
-    "mechanism": {
-      "commit": "1a07716",
-      "content_hash": "978ce78a8cb212962709ae9d5f9d3150894a2ddd160818897329a80ea01485c6",
-      "paths": [
-        "backend/juridicotech/dados/projeto_p001.json",
-        "backend/juridicotech/dados/vgp_lc030_2007_zm.json",
-        "backend/juridicotech/modules/conformidade_urbanistica.py",
-        "backend/tests/test_conformidade_urbanistica.py"
-      ],
-      "repo": "JURIDICO-TECH"
-    }
-  },
-  {
-    "id": "PRF-0283",
-    "mechanism": {
-      "commit": "1a07716",
-      "content_hash": "978ce78a8cb212962709ae9d5f9d3150894a2ddd160818897329a80ea01485c6",
-      "paths": [
-        "backend/juridicotech/dados/projeto_p001.json",
-        "backend/juridicotech/dados/vgp_lc030_2007_zm.json",
-        "backend/juridicotech/modules/conformidade_urbanistica.py",
-        "backend/tests/test_conformidade_urbanistica.py"
-      ],
-      "repo": "JURIDICO-TECH"
-    }
-  },
-  {
     "id": "PRF-0284",
     "mechanism": {
       "commit": "1a07716",
@@ -484,73 +456,7 @@
     }
   },
   {
-    "id": "PRF-0285",
-    "mechanism": {
-      "commit": "1a07716",
-      "content_hash": "978ce78a8cb212962709ae9d5f9d3150894a2ddd160818897329a80ea01485c6",
-      "paths": [
-        "backend/juridicotech/dados/projeto_p001.json",
-        "backend/juridicotech/dados/vgp_lc030_2007_zm.json",
-        "backend/juridicotech/modules/conformidade_urbanistica.py",
-        "backend/tests/test_conformidade_urbanistica.py"
-      ],
-      "repo": "JURIDICO-TECH"
-    }
-  },
-  {
-    "id": "PRF-0286",
-    "mechanism": {
-      "commit": "1a07716",
-      "content_hash": "978ce78a8cb212962709ae9d5f9d3150894a2ddd160818897329a80ea01485c6",
-      "paths": [
-        "backend/juridicotech/dados/projeto_p001.json",
-        "backend/juridicotech/dados/vgp_lc030_2007_zm.json",
-        "backend/juridicotech/modules/conformidade_urbanistica.py",
-        "backend/tests/test_conformidade_urbanistica.py"
-      ],
-      "repo": "JURIDICO-TECH"
-    }
-  },
-  {
-    "id": "PRF-0287",
-    "mechanism": {
-      "commit": "1a07716",
-      "content_hash": "978ce78a8cb212962709ae9d5f9d3150894a2ddd160818897329a80ea01485c6",
-      "paths": [
-        "backend/juridicotech/dados/projeto_p001.json",
-        "backend/juridicotech/dados/vgp_lc030_2007_zm.json",
-        "backend/juridicotech/modules/conformidade_urbanistica.py",
-        "backend/tests/test_conformidade_urbanistica.py"
-      ],
-      "repo": "JURIDICO-TECH"
-    }
-  },
-  {
     "id": "PRF-0288",
-    "mechanism": {
-      "commit": "885e42c",
-      "content_hash": "e39d919bd0d4541461d7cf5a3f418b2a48480c057b7f824375ec268749f27a2c",
-      "paths": [
-        "backend/juridicotech/modules/previsoes_processo.py",
-        "backend/tests/test_previsoes_processo.py"
-      ],
-      "repo": "JURIDICO-TECH"
-    }
-  },
-  {
-    "id": "PRF-0289",
-    "mechanism": {
-      "commit": "885e42c",
-      "content_hash": "e39d919bd0d4541461d7cf5a3f418b2a48480c057b7f824375ec268749f27a2c",
-      "paths": [
-        "backend/juridicotech/modules/previsoes_processo.py",
-        "backend/tests/test_previsoes_processo.py"
-      ],
-      "repo": "JURIDICO-TECH"
-    }
-  },
-  {
-    "id": "PRF-0290",
     "mechanism": {
       "commit": "885e42c",
       "content_hash": "e39d919bd0d4541461d7cf5a3f418b2a48480c057b7f824375ec268749f27a2c",
@@ -1002,6 +908,114 @@
         "infra/laboratorio/identidade_da_instancia.py"
       ],
       "repo": "LICEU_6.0_CONSTRUTORA_VIRTUAL"
+    }
+  },
+  {
+    "id": "PRF-0528",
+    "mechanism": {
+      "attested_by": "GitHub Actions run 46706828738, job 142855157584, repositorio laverssiera/JURIDICO-TECH, head b7dc7d7: passo 'PRF-0282 0283 o caso real segue indeterminado com as faltas nomeadas' success (1 passed in 0.09s)",
+      "commit": "b7dc7d71756038a7f56343a5b636aa488d25a981",
+      "content_hash": "211c46fab623e2be6f9aadefe8d0400b64f82b79389403869f6b5d51c52065c6",
+      "paths": [
+        "backend/juridicotech/dados/projeto_p001.json",
+        "backend/juridicotech/dados/vgp_lc030_2007_zm.json",
+        "backend/juridicotech/modules/conformidade_urbanistica.py",
+        "backend/tests/test_conformidade_urbanistica.py"
+      ],
+      "reexecuted_at": "2026-12-01",
+      "repo": "JURIDICO-TECH"
+    }
+  },
+  {
+    "id": "PRF-0529",
+    "mechanism": {
+      "attested_by": "GitHub Actions run 46706828738, job 142855157584, repositorio laverssiera/JURIDICO-TECH, head b7dc7d7: passo 'PRF-0282 0283 o caso real segue indeterminado com as faltas nomeadas' success (1 passed in 0.09s)",
+      "commit": "b7dc7d71756038a7f56343a5b636aa488d25a981",
+      "content_hash": "211c46fab623e2be6f9aadefe8d0400b64f82b79389403869f6b5d51c52065c6",
+      "paths": [
+        "backend/juridicotech/dados/projeto_p001.json",
+        "backend/juridicotech/dados/vgp_lc030_2007_zm.json",
+        "backend/juridicotech/modules/conformidade_urbanistica.py",
+        "backend/tests/test_conformidade_urbanistica.py"
+      ],
+      "reexecuted_at": "2026-12-01",
+      "repo": "JURIDICO-TECH"
+    }
+  },
+  {
+    "id": "PRF-0530",
+    "mechanism": {
+      "attested_by": "GitHub Actions run 46706828738, job 142855157584, repositorio laverssiera/JURIDICO-TECH, head b7dc7d7: passo 'PRF-0285 leitura pendente devolve None' success (1 passed in 0.10s)",
+      "commit": "b7dc7d71756038a7f56343a5b636aa488d25a981",
+      "content_hash": "211c46fab623e2be6f9aadefe8d0400b64f82b79389403869f6b5d51c52065c6",
+      "paths": [
+        "backend/juridicotech/dados/projeto_p001.json",
+        "backend/juridicotech/dados/vgp_lc030_2007_zm.json",
+        "backend/juridicotech/modules/conformidade_urbanistica.py",
+        "backend/tests/test_conformidade_urbanistica.py"
+      ],
+      "reexecuted_at": "2026-12-01",
+      "repo": "JURIDICO-TECH"
+    }
+  },
+  {
+    "id": "PRF-0531",
+    "mechanism": {
+      "attested_by": "GitHub Actions run 46706828738, job 142855157584, repositorio laverssiera/JURIDICO-TECH, head b7dc7d7: passo 'PRF-0286 leituras que concordam produzem veredito' success (1 passed in 0.02s)",
+      "commit": "b7dc7d71756038a7f56343a5b636aa488d25a981",
+      "content_hash": "211c46fab623e2be6f9aadefe8d0400b64f82b79389403869f6b5d51c52065c6",
+      "paths": [
+        "backend/juridicotech/dados/projeto_p001.json",
+        "backend/juridicotech/dados/vgp_lc030_2007_zm.json",
+        "backend/juridicotech/modules/conformidade_urbanistica.py",
+        "backend/tests/test_conformidade_urbanistica.py"
+      ],
+      "reexecuted_at": "2026-12-01",
+      "repo": "JURIDICO-TECH"
+    }
+  },
+  {
+    "id": "PRF-0532",
+    "mechanism": {
+      "attested_by": "GitHub Actions run 46706828738, job 142855157584, repositorio laverssiera/JURIDICO-TECH, head b7dc7d7: passo 'PRF-0287 suite da conformidade urbanistica' success (59 passed in 0.10s)",
+      "commit": "b7dc7d71756038a7f56343a5b636aa488d25a981",
+      "content_hash": "211c46fab623e2be6f9aadefe8d0400b64f82b79389403869f6b5d51c52065c6",
+      "paths": [
+        "backend/juridicotech/dados/projeto_p001.json",
+        "backend/juridicotech/dados/vgp_lc030_2007_zm.json",
+        "backend/juridicotech/modules/conformidade_urbanistica.py",
+        "backend/tests/test_conformidade_urbanistica.py"
+      ],
+      "reexecuted_at": "2026-12-01",
+      "repo": "JURIDICO-TECH"
+    }
+  },
+  {
+    "id": "PRF-0533",
+    "mechanism": {
+      "attested_by": "GitHub Actions run 46706828738, job 142855157584, repositorio laverssiera/JURIDICO-TECH, head b7dc7d7: passo 'PRF-0289 o selo separa derivar de registrar' success (1 passed in 0.08s)",
+      "commit": "b7dc7d71756038a7f56343a5b636aa488d25a981",
+      "content_hash": "5792ddd291bc55ed6a583c26bcded4d7e4dd44e2194ab2eb74d6938a303852ec",
+      "paths": [
+        "backend/juridicotech/modules/previsoes_processo.py",
+        "backend/tests/test_previsoes_processo.py"
+      ],
+      "reexecuted_at": "2026-12-01",
+      "repo": "JURIDICO-TECH"
+    }
+  },
+  {
+    "id": "PRF-0534",
+    "mechanism": {
+      "attested_by": "GitHub Actions run 46706828738, job 142855157584, repositorio laverssiera/JURIDICO-TECH, head b7dc7d7: passo 'PRF-0290 so o que a base concluiu vira previsao' success (1 passed in 0.04s)",
+      "commit": "b7dc7d71756038a7f56343a5b636aa488d25a981",
+      "content_hash": "5792ddd291bc55ed6a583c26bcded4d7e4dd44e2194ab2eb74d6938a303852ec",
+      "paths": [
+        "backend/juridicotech/modules/previsoes_processo.py",
+        "backend/tests/test_previsoes_processo.py"
+      ],
+      "reexecuted_at": "2026-12-01",
+      "repo": "JURIDICO-TECH"
     }
   }
 ]
