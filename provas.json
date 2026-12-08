@@ -892,34 +892,6 @@
     }
   },
   {
-    "id": "PRF-0551",
-    "mechanism": {
-      "attested_by": "GitHub Actions run 47904097175, job 146924216477, repositorio laverssiera/LICEU_6.0_CONSTRUTORA_VIRTUAL, head fc6fee4, workflow cc72-prf-replay.yml: step 'PRF-0378 usuarios do workspace sob autoridade' success (33 passed, 1 warning in 3.39s)",
-      "commit": "fc6fee4730978bc7eda1736c5635f855709cc79e",
-      "content_hash": "49f6c0f499f78b6b006d6f2d425154d49931d61adbb12ad1b3e8608314600614",
-      "paths": [
-        "cv-backend-core/app/services/kanban_runtime.py",
-        "cv-backend-core/tests/test_workspace_users_autoridade.py"
-      ],
-      "reexecuted_at": "2026-12-07",
-      "repo": "LICEU_6.0_CONSTRUTORA_VIRTUAL"
-    }
-  },
-  {
-    "id": "PRF-0552",
-    "mechanism": {
-      "attested_by": "GitHub Actions run 47904097175, job 146924216477, repositorio laverssiera/LICEU_6.0_CONSTRUTORA_VIRTUAL, head fc6fee4, workflow cc72-prf-replay.yml: step 'PRF-0379 papel fora do Kanban' success (12 passed, 1 warning in 1.18s)",
-      "commit": "fc6fee4730978bc7eda1736c5635f855709cc79e",
-      "content_hash": "7278a6cebd5a2c9e7230f0b5117ef3dd5442ec9482f444015bfe77ee7a761c45",
-      "paths": [
-        "cv-backend-core/app/services/kanban_runtime.py",
-        "cv-backend-core/tests/test_papel_fora_do_kanban.py"
-      ],
-      "reexecuted_at": "2026-12-07",
-      "repo": "LICEU_6.0_CONSTRUTORA_VIRTUAL"
-    }
-  },
-  {
     "id": "PRF-0563",
     "mechanism": {
       "attested_by": "GitHub Actions run 47968369579, job 147147826269, repositorio laverssiera/LICEU_6.0_CONSTRUTORA_VIRTUAL, head fb06bc6, workflow cc72-prf-replay.yml: step 'PRF-0429 testemunha nao declara o que viu' success (6 passed, 1 warning in 1.54s)",
@@ -1074,6 +1046,34 @@
         "cv-backend-core/app/services/authority_replica.py",
         "infra/laboratorio/compose.yml",
         "infra/laboratorio/prova_f_a_linha_sobrevive.py"
+      ],
+      "reexecuted_at": "2026-12-08",
+      "repo": "LICEU_6.0_CONSTRUTORA_VIRTUAL"
+    }
+  },
+  {
+    "id": "PRF-0581",
+    "mechanism": {
+      "attested_by": "GitHub Actions run 48095955481, job 147581985985, repositorio laverssiera/LICEU_6.0_CONSTRUTORA_VIRTUAL, head c41f56a, workflow cc72-prf-replay.yml: step 'PRF-0378 usuarios do workspace sob autoridade' success (33 passed, 1 warning in 2.29s)",
+      "commit": "c41f56ac830ef4c28bca88ae3aef67aa6646905c",
+      "content_hash": "d555bb3475a9af3b4e6d615b97768a03995f54ca67d6070ee446a1c0317f06b1",
+      "paths": [
+        "cv-backend-core/app/services/kanban_runtime.py",
+        "cv-backend-core/tests/test_workspace_users_autoridade.py"
+      ],
+      "reexecuted_at": "2026-12-08",
+      "repo": "LICEU_6.0_CONSTRUTORA_VIRTUAL"
+    }
+  },
+  {
+    "id": "PRF-0582",
+    "mechanism": {
+      "attested_by": "GitHub Actions run 48095955481, job 147581985985, repositorio laverssiera/LICEU_6.0_CONSTRUTORA_VIRTUAL, head c41f56a, workflow cc72-prf-replay.yml: step 'PRF-0379 papel fora do Kanban' success (12 passed, 1 warning in 1.39s)",
+      "commit": "c41f56ac830ef4c28bca88ae3aef67aa6646905c",
+      "content_hash": "97434e73ce1a17b76691ea575c8a2912c2085c694ba16bbca865ef55f09c7f17",
+      "paths": [
+        "cv-backend-core/app/services/kanban_runtime.py",
+        "cv-backend-core/tests/test_papel_fora_do_kanban.py"
       ],
       "reexecuted_at": "2026-12-08",
       "repo": "LICEU_6.0_CONSTRUTORA_VIRTUAL"
