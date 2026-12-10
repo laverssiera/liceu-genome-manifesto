@@ -1052,11 +1052,11 @@
     }
   },
   {
-    "id": "PRF-0583",
+    "id": "PRF-0585",
     "mechanism": {
-      "attested_by": "GitHub Actions run 48129755559, job 147702432865, repositorio laverssiera/LICEU_6.0_CONSTRUTORA_VIRTUAL, head b083b8c, workflow cc72-prf-replay.yml: step 'PRF-0378 usuarios do workspace sob autoridade' success (33 passed, 1 warning in 1.79s)",
-      "commit": "b083b8c3ae08060851399c45e156a616fa027391",
-      "content_hash": "9fe3ba5e0b4d85d61a728369a67084a0600721b202d5be95cc053a41baf5e621",
+      "attested_by": "GitHub Actions run 48634244378, job 149466157395, repositorio laverssiera/LICEU_6.0_CONSTRUTORA_VIRTUAL, head 613fc9e, workflow cc72-prf-replay.yml: step 'PRF-0378 usuarios do workspace sob autoridade' success (33 passed, 1 warning in 2.33s)",
+      "commit": "613fc9ef09e94da20c8b62036dae6ed3b7749494",
+      "content_hash": "b4ea2e8fd2998b998113c0908141fb951f64920a3694c0a503697f7503d93478",
       "paths": [
         "cv-backend-core/app/services/kanban_runtime.py",
         "cv-backend-core/tests/test_workspace_users_autoridade.py"
@@ -1066,11 +1066,11 @@
     }
   },
   {
-    "id": "PRF-0584",
+    "id": "PRF-0586",
     "mechanism": {
-      "attested_by": "GitHub Actions run 48129755559, job 147702432865, repositorio laverssiera/LICEU_6.0_CONSTRUTORA_VIRTUAL, head b083b8c, workflow cc72-prf-replay.yml: step 'PRF-0379 papel fora do Kanban' success (12 passed, 1 warning in 1.04s)",
-      "commit": "b083b8c3ae08060851399c45e156a616fa027391",
-      "content_hash": "be7e037f898b74c5ae4e6d6c41ad45a364ce3343974e68dc8c9a218ba70f53e5",
+      "attested_by": "GitHub Actions run 48634244378, job 149466157395, repositorio laverssiera/LICEU_6.0_CONSTRUTORA_VIRTUAL, head 613fc9e, workflow cc72-prf-replay.yml: step 'PRF-0379 papel fora do Kanban' success (12 passed, 1 warning in 1.43s)",
+      "commit": "613fc9ef09e94da20c8b62036dae6ed3b7749494",
+      "content_hash": "c1ad0e1ad5a7002b87426913401e47d847a787c131bfa33f7f9f4f0d0e59a448",
       "paths": [
         "cv-backend-core/app/services/kanban_runtime.py",
         "cv-backend-core/tests/test_papel_fora_do_kanban.py"
