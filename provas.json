@@ -1052,30 +1052,30 @@
     }
   },
   {
-    "id": "PRF-0581",
+    "id": "PRF-0583",
     "mechanism": {
-      "attested_by": "GitHub Actions run 48095955481, job 147581985985, repositorio laverssiera/LICEU_6.0_CONSTRUTORA_VIRTUAL, head c41f56a, workflow cc72-prf-replay.yml: step 'PRF-0378 usuarios do workspace sob autoridade' success (33 passed, 1 warning in 2.29s)",
-      "commit": "c41f56ac830ef4c28bca88ae3aef67aa6646905c",
-      "content_hash": "d555bb3475a9af3b4e6d615b97768a03995f54ca67d6070ee446a1c0317f06b1",
+      "attested_by": "GitHub Actions run 48129755559, job 147702432865, repositorio laverssiera/LICEU_6.0_CONSTRUTORA_VIRTUAL, head b083b8c, workflow cc72-prf-replay.yml: step 'PRF-0378 usuarios do workspace sob autoridade' success (33 passed, 1 warning in 1.79s)",
+      "commit": "b083b8c3ae08060851399c45e156a616fa027391",
+      "content_hash": "9fe3ba5e0b4d85d61a728369a67084a0600721b202d5be95cc053a41baf5e621",
       "paths": [
         "cv-backend-core/app/services/kanban_runtime.py",
         "cv-backend-core/tests/test_workspace_users_autoridade.py"
       ],
-      "reexecuted_at": "2026-12-08",
+      "reexecuted_at": "2026-12-10",
       "repo": "LICEU_6.0_CONSTRUTORA_VIRTUAL"
     }
   },
   {
-    "id": "PRF-0582",
+    "id": "PRF-0584",
     "mechanism": {
-      "attested_by": "GitHub Actions run 48095955481, job 147581985985, repositorio laverssiera/LICEU_6.0_CONSTRUTORA_VIRTUAL, head c41f56a, workflow cc72-prf-replay.yml: step 'PRF-0379 papel fora do Kanban' success (12 passed, 1 warning in 1.39s)",
-      "commit": "c41f56ac830ef4c28bca88ae3aef67aa6646905c",
-      "content_hash": "97434e73ce1a17b76691ea575c8a2912c2085c694ba16bbca865ef55f09c7f17",
+      "attested_by": "GitHub Actions run 48129755559, job 147702432865, repositorio laverssiera/LICEU_6.0_CONSTRUTORA_VIRTUAL, head b083b8c, workflow cc72-prf-replay.yml: step 'PRF-0379 papel fora do Kanban' success (12 passed, 1 warning in 1.04s)",
+      "commit": "b083b8c3ae08060851399c45e156a616fa027391",
+      "content_hash": "be7e037f898b74c5ae4e6d6c41ad45a364ce3343974e68dc8c9a218ba70f53e5",
       "paths": [
         "cv-backend-core/app/services/kanban_runtime.py",
         "cv-backend-core/tests/test_papel_fora_do_kanban.py"
       ],
-      "reexecuted_at": "2026-12-08",
+      "reexecuted_at": "2026-12-10",
       "repo": "LICEU_6.0_CONSTRUTORA_VIRTUAL"
     }
   }
