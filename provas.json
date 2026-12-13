@@ -599,47 +599,6 @@
     }
   },
   {
-    "id": "PRF-0477",
-    "mechanism": {
-      "commit": "14815ad",
-      "content_hash": "0449ceecbfc26c7a71fe8d1237ca1ef60b71603314ca76280a7dd779d0529e08",
-      "paths": [
-        "cv-backend-core/app/services/decisao_aberta.py",
-        "cv-backend-core/app/models/decisao_aberta.py",
-        "cv-backend-core/tests/test_emissao_da_decisao.py",
-        "infra/laboratorio/prova_k06_a_forja.py",
-        "cv-backend-core/app/services/mae_que_atende.py"
-      ],
-      "repo": "LICEU_6.0_CONSTRUTORA_VIRTUAL"
-    }
-  },
-  {
-    "id": "PRF-0478",
-    "mechanism": {
-      "commit": "14815ad",
-      "content_hash": "334e4ef1178b971fef60216f29a1b19bea58002df95dbd954cb9ab70bd07ecba",
-      "paths": [
-        "cv-backend-core/app/services/decisao_aberta.py",
-        "infra/laboratorio/prova_censo_linha_de_base.py",
-        "cv-backend-core/app/services/mae_que_atende.py"
-      ],
-      "repo": "LICEU_6.0_CONSTRUTORA_VIRTUAL"
-    }
-  },
-  {
-    "id": "PRF-0479",
-    "mechanism": {
-      "commit": "14815ad",
-      "content_hash": "24342a2827d18b2a81cfb5e54e41d4566bb4739a9b106699f06f2b7ed9771763",
-      "paths": [
-        "infra/laboratorio/prova_unk0024.py",
-        "cv-backend-core/app/services/decisao_aberta.py",
-        "cv-backend-core/app/services/mae_que_atende.py"
-      ],
-      "repo": "LICEU_6.0_CONSTRUTORA_VIRTUAL"
-    }
-  },
-  {
     "id": "PRF-0480",
     "mechanism": {
       "commit": "861dfb0",
@@ -725,18 +684,6 @@
         "backend/tests/test_recommendation_publisher.py"
       ],
       "repo": "John-Brasileiro-"
-    }
-  },
-  {
-    "id": "PRF-0496",
-    "mechanism": {
-      "commit": "14815ad",
-      "content_hash": "e750ded999932945e064e33336519752960a1f65037a77dbeb46949711363e5d",
-      "paths": [
-        "infra/laboratorio/prova_d0_dsn.py",
-        "infra/laboratorio/identidade_da_instancia.py"
-      ],
-      "repo": "LICEU_6.0_CONSTRUTORA_VIRTUAL"
     }
   },
   {
@@ -1076,6 +1023,67 @@
         "infra/laboratorio/prova_f_a_linha_sobrevive.py"
       ],
       "reexecuted_at": "2026-12-10",
+      "repo": "LICEU_6.0_CONSTRUTORA_VIRTUAL"
+    }
+  },
+  {
+    "id": "PRF-0597",
+    "mechanism": {
+      "attested_by": "recibo de LABORATORIO docs/evidence/2026-12-13-renovacao-laboratorio.json: rodada local, execucao NAO atestada por terceiro; artefatos gravados no liceu-genome com sha256",
+      "commit": "216fae5dbe00f46157582ed43c7e84b4ceac0d8f",
+      "content_hash": "0449ceecbfc26c7a71fe8d1237ca1ef60b71603314ca76280a7dd779d0529e08",
+      "paths": [
+        "cv-backend-core/app/services/decisao_aberta.py",
+        "cv-backend-core/app/models/decisao_aberta.py",
+        "cv-backend-core/tests/test_emissao_da_decisao.py",
+        "infra/laboratorio/prova_k06_a_forja.py",
+        "cv-backend-core/app/services/mae_que_atende.py"
+      ],
+      "reexecuted_at": "2026-12-13",
+      "repo": "LICEU_6.0_CONSTRUTORA_VIRTUAL"
+    }
+  },
+  {
+    "id": "PRF-0598",
+    "mechanism": {
+      "attested_by": "recibo de LABORATORIO docs/evidence/2026-12-13-renovacao-laboratorio.json: rodada local, execucao NAO atestada por terceiro; artefatos gravados no liceu-genome com sha256",
+      "commit": "216fae5dbe00f46157582ed43c7e84b4ceac0d8f",
+      "content_hash": "334e4ef1178b971fef60216f29a1b19bea58002df95dbd954cb9ab70bd07ecba",
+      "paths": [
+        "cv-backend-core/app/services/decisao_aberta.py",
+        "infra/laboratorio/prova_censo_linha_de_base.py",
+        "cv-backend-core/app/services/mae_que_atende.py"
+      ],
+      "reexecuted_at": "2026-12-13",
+      "repo": "LICEU_6.0_CONSTRUTORA_VIRTUAL"
+    }
+  },
+  {
+    "id": "PRF-0599",
+    "mechanism": {
+      "attested_by": "recibo de LABORATORIO docs/evidence/2026-12-13-renovacao-laboratorio.json: rodada local, execucao NAO atestada por terceiro; artefatos gravados no liceu-genome com sha256",
+      "commit": "216fae5dbe00f46157582ed43c7e84b4ceac0d8f",
+      "content_hash": "24342a2827d18b2a81cfb5e54e41d4566bb4739a9b106699f06f2b7ed9771763",
+      "paths": [
+        "infra/laboratorio/prova_unk0024.py",
+        "cv-backend-core/app/services/decisao_aberta.py",
+        "cv-backend-core/app/services/mae_que_atende.py"
+      ],
+      "reexecuted_at": "2026-12-13",
+      "repo": "LICEU_6.0_CONSTRUTORA_VIRTUAL"
+    }
+  },
+  {
+    "id": "PRF-0600",
+    "mechanism": {
+      "attested_by": "recibo de LABORATORIO docs/evidence/2026-12-13-renovacao-laboratorio.json: rodada local, execucao NAO atestada por terceiro; artefatos gravados no liceu-genome com sha256",
+      "commit": "216fae5dbe00f46157582ed43c7e84b4ceac0d8f",
+      "content_hash": "e750ded999932945e064e33336519752960a1f65037a77dbeb46949711363e5d",
+      "paths": [
+        "infra/laboratorio/prova_d0_dsn.py",
+        "infra/laboratorio/identidade_da_instancia.py"
+      ],
+      "reexecuted_at": "2026-12-13",
       "repo": "LICEU_6.0_CONSTRUTORA_VIRTUAL"
     }
   }
