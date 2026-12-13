@@ -1,0 +1,9 @@
+<!doctype html>
+<meta charset="utf-8"><title>mutacoes do visualizador</title>
+<pre id="saida">rodando...</pre>
+<script type="module">
+import { executar } from "./mutacoes.mjs";
+const r = executar();
+document.getElementById("saida").textContent = r.linhas.join("\n") + (r.ok ? "\n\nTODAS AS MUTACOES PEGAS" : "\n\nMUTACAO NAO PEGA");
+document.title = r.ok ? "OK" : "FALHA";
+</script>

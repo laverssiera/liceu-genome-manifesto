@@ -1,0 +1,48 @@
+# O estado.json do visualizador e DERIVADO, e a tela e servida do MESMO commit
+# que o gerou. Esta CI regenera e reprova o commit em que o arquivo difere: edicao
+# a mao, ou fonte que mudou sem regeneracao.
+#
+# "A cada tag do protocolo": o liceu-protocol nao pode disparar este repositorio
+# sem um token entre repositorios, e token novo e ato do titular. Ate la, a
+# rodada diaria pega a tag nova: o --conferir falha e diz para regerar.
+name: estado do visualizador
+
+on:
+  push:
+  pull_request:
+  schedule:
+    - cron: "17 9 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  estado:
+    name: o estado.json e o derivado, e as regras da tela pegam mutacao
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - name: liceu-protocol (publico), com tags
+        uses: actions/checkout@v4
+        with:
+          repository: laverssiera/liceu-protocol
+          path: _protocolo
+          fetch-depth: 0
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "20"
+      - name: Dependencias
+        run: python -m pip install --upgrade pip && pip install "pyyaml>=6.0" "jsonschema>=4.0"
+      - name: O estado.json commitado e o derivado?
+        run: python scripts/gerar_estado.py --protocolo _protocolo --conferir
+      - name: Gerador (com a mutacao de cada guarda)
+        run: python -m unittest scripts/test_gerar_estado.py -v
+      - name: Regras da tela (seis mutacoes, cada uma tem de falhar sem a guarda)
+        run: node viewer/test/run.mjs
+      - name: Contraste medido dos pares que a tela usa (WCAG 2.2 AA)
+        run: python viewer/contraste.py && python -m unittest viewer/test_contraste.py -v

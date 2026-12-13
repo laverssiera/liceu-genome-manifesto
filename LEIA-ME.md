@@ -12,5 +12,15 @@ confere byte a byte que este repositorio e o derivado do head dela.
 | `pfc.json` | falsas afirmacoes evitadas: id e os testes de regressao (repo, file, name) |
 | `tools/` | as ferramentas que as CIs rodam, copias byte a byte das do genoma; entre elas a guarda de privacidade dos repositorios publicos, sem a lista de negacao, que entra por secret |
 
+Gerado AQUI, pela CI deste repositorio, e nao pelo genoma (o genoma confere o
+resto e deixa estes fora, por lista fechada):
+
+| arquivo | o que e |
+|---|---|
+| `estado.json` | o estado que o visualizador mostra, DERIVADO por `scripts/gerar_estado.py` do liceu-protocol (tag publicada e main) e do `provas.json`. NAO EDITAR: a CI regenera e reprova a diferenca |
+| `scripts/` | o gerador e os testes dele |
+| `viewer/` | o visualizador, somente leitura; le `estado.json` por fetch relativo, sem dado embutido |
+| `.github/` | a CI que regenera o estado e roda as mutacoes das regras da tela |
+
 Sem titulo, nota ou evidencia de prova nenhuma. Os consumidores buscam tudo
 POR SHA: `git ls-remote` no main, e daqui em diante a URL do sha.

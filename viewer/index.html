@@ -1,0 +1,19 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Genoma LICEU — visualizador do verificador</title>
+<link rel="stylesheet" href="tokens.css">
+<link rel="stylesheet" href="estilo.css">
+</head>
+<body>
+<!-- Somente leitura (R01). Nenhum dado aqui: tudo vem de ../estado.json. -->
+<div id="raiz" aria-live="polite"></div>
+<noscript><footer class="prov" data-prov="vazio"><span class="vermelho">nada medido</span>: a tela le o estado.json por script, e o script nao rodou</footer></noscript>
+<script type="module">
+import { montar } from "./app.js";
+montar(document.getElementById("raiz"));
+</script>
+</body>
+</html>

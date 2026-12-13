@@ -1,0 +1,37 @@
+/* Texto sempre em white sobre obsidian/graphite. A cor da camada e do estado vai
+   em BORDA e MARCADOR (componente, 3:1), nunca como cor de texto: ver
+   viewer/contraste.py e o RULES.md do repositorio de tokens (Bloco D). */
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--liceu-obsidian); color: var(--liceu-white);
+       font: 15px/1.5 var(--liceu-sans); padding-bottom: calc(var(--liceu-layout-prov) + 16px); }
+.mono { font-family: var(--liceu-mono); }
+.vazio { border-bottom: 2px solid var(--liceu-blocked); }
+.topo { display: flex; justify-content: space-between; align-items: center; gap: 16px;
+        padding: 12px 20px; background: var(--liceu-graphite); border-bottom: 1px solid var(--liceu-steel); }
+h1 { font-size: 18px; margin: 0; }
+h2 { font-size: 16px; margin: 0 0 8px; }
+h3 { font-size: 14px; margin: 16px 0 4px; }
+main { padding: 16px 20px; display: grid; gap: 16px; max-width: 1100px; }
+.ref { background: var(--liceu-graphite); border: 1px solid var(--liceu-steel); border-radius: var(--liceu-radius-md); padding: 12px 16px; }
+.dim { font-weight: normal; }
+.numeros span, .verif span { margin-right: 20px; }
+.verif { margin-top: 4px; }
+ol, ul { margin: 0; padding-left: 0; list-style: none; }
+.evento { display: flex; gap: 10px; align-items: center; padding: 4px 8px; margin: 4px 0;
+          border-left: 4px solid var(--liceu-slate); }
+.chip { font-family: var(--liceu-mono); font-size: 12px; padding: 1px 6px; border: 2px solid var(--liceu-slate);
+        border-radius: var(--liceu-radius-sm); min-width: 120px; text-align: center; }
+.st-implementado { border-left-color: var(--liceu-verified); }   .st-implementado .chip { border-color: var(--liceu-verified); }
+.st-declarado { border-left-color: var(--liceu-attention); border-left-style: dashed; }  .st-declarado .chip { border-color: var(--liceu-attention); }
+.st-dono-errado { border-left-color: var(--liceu-blocked); }     .st-dono-errado .chip { border-color: var(--liceu-blocked); }
+.st-nao-iniciada { border-left-style: dotted; }
+.st-auditoria { border-left-style: double; }
+.st-desconhecido { border-left-color: var(--liceu-blocked); border-left-style: dotted; }
+.epoca.ouro { border: 2px solid var(--liceu-authority); padding: 2px 8px; }
+.prov { position: fixed; left: 0; right: 0; bottom: 0; min-height: var(--liceu-layout-prov);
+        display: flex; flex-wrap: wrap; gap: 20px; align-items: center; padding: 8px 20px;
+        background: var(--liceu-graphite); border-top: 2px solid var(--liceu-steel); font-size: 13px; }
+.prov[data-prov="vazio"] { border-top-color: var(--liceu-blocked); }
+.vermelho { border-bottom: 2px solid var(--liceu-blocked); font-weight: bold; }
+:focus-visible { outline: 2px solid var(--liceu-white); outline-offset: 2px; }
+@media (prefers-reduced-motion: reduce) { * { transition: none !important; animation: none !important; } }
