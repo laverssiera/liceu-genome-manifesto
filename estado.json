@@ -4,17 +4,17 @@
   "protocolo": {
     "origem": "https://github.com/laverssiera/liceu-protocol",
     "tag_publicada": {
-      "ref": "v0.32.0",
-      "commit": "06a1d929c56a0070ff7a9e9ba014424b8fee92d8",
-      "commit_data": "2026-11-06T12:41:31-03:00",
+      "ref": "v0.33.0",
+      "commit": "1c98bd7900bc31ffaa6919774dbb66a00bf62a59",
+      "commit_data": "2026-12-13T19:22:31-03:00",
       "versao": {
         "constitution": "1.18.0",
-        "conformance_kit": "0.32.0",
-        "registry_checker": "1.8.0",
+        "conformance_kit": "0.33.0",
+        "registry_checker": "1.13.0",
         "federation_sdk": "0.7.0",
-        "package_date": "2026-11-06"
+        "package_date": "2026-12-13"
       },
-      "event_registry_versao": "1.10.0",
+      "event_registry_versao": "1.11.0",
       "particao": {
         "posicoes": 5,
         "antecedentes": 2,
@@ -29,7 +29,7 @@
         ]
       },
       "teto": {
-        "implementados_nas_posicoes": 0,
+        "implementados_nas_posicoes": 1,
         "posicoes": 5
       },
       "eventos": [
@@ -43,11 +43,11 @@
         },
         {
           "event_type": "archimedes.planning.state.authoritative",
-          "implementation_status": "DECLARED_BUT_NOT_IMPLEMENTED",
+          "implementation_status": "IMPLEMENTED",
           "posicao_na_cadeia": 1,
           "precede_elo": null,
           "natureza": null,
-          "conformance_tests": 0
+          "conformance_tests": 1
         },
         {
           "event_type": "cefeida.evidence.published",
@@ -140,9 +140,9 @@
       ],
       "verificador": {
         "executado": true,
-        "registry_checker": "1.6.1",
-        "propriedades_sustentadas": 14,
-        "verificadas": 18,
+        "registry_checker": "1.13.0",
+        "propriedades_sustentadas": 21,
+        "verificadas": 25,
         "detectores_disparados": 4,
         "disparados_por_nivel": {
           "AVISO": 4
@@ -298,10 +298,10 @@
   },
   "provas": {
     "medido": true,
-    "sha256": "f0ccc29432b2f8f4f821e8d31c6770368f9f4ed4564e629415de91305330ab1e",
+    "sha256": "71411203ce526c0e1dd21d10004f3416195207f1096850babb0672aeb39b4715",
     "registros": 83,
-    "com_reexecuted_at": 26,
-    "com_attested_by": 26
+    "com_reexecuted_at": 27,
+    "com_attested_by": 27
   },
   "autoridade": {
     "epoca_vigente": null,
