@@ -539,18 +539,6 @@
     }
   },
   {
-    "id": "PRF-0395",
-    "mechanism": {
-      "commit": "eac739c",
-      "content_hash": "d9e949ba1480693111940a2c69d686311861da425ee757b36dbe3cf6d5ee759b",
-      "paths": [
-        "cv-backend-core/app/services/boundary_conformance.py",
-        "cv-backend-core/tests/test_boundary_conformance.py"
-      ],
-      "repo": "LICEU_6.0_CONSTRUTORA_VIRTUAL"
-    }
-  },
-  {
     "id": "PRF-0402",
     "mechanism": {
       "commit": "c60ab6a",
@@ -1084,6 +1072,20 @@
         "infra/laboratorio/identidade_da_instancia.py"
       ],
       "reexecuted_at": "2026-12-13",
+      "repo": "LICEU_6.0_CONSTRUTORA_VIRTUAL"
+    }
+  },
+  {
+    "id": "PRF-0602",
+    "mechanism": {
+      "attested_by": "GitHub Actions run 49808999650, job 153460710767, repositorio laverssiera/LICEU_6.0_CONSTRUTORA_VIRTUAL, head 02d6846, workflow cc72-prf-replay.yml: step 'PRF-0395 fato sem epoca, os quatro casos da fase 2' success (4 passed, 16 deselected, 1 warning in 2.00s)",
+      "commit": "02d6846b15c5ee7ddb8512bd09aeb1ee27ff9597",
+      "content_hash": "2b7bfa118902cf1bd974ab46fac5d0d7e9740e370c5bd3cd2e02cf958bbccfeb",
+      "paths": [
+        "cv-backend-core/app/services/boundary_conformance.py",
+        "cv-backend-core/tests/test_boundary_conformance.py"
+      ],
+      "reexecuted_at": "2026-12-16",
       "repo": "LICEU_6.0_CONSTRUTORA_VIRTUAL"
     }
   }
