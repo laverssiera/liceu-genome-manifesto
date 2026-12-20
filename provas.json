@@ -552,17 +552,6 @@
     }
   },
   {
-    "id": "PRF-0407",
-    "mechanism": {
-      "commit": "8492eeb",
-      "content_hash": "66d949248208fe937cf3dd9fdefa50cb9db1e5e462fd0e3fa9da705c17291d4f",
-      "paths": [
-        "liceu_protocol/liceu_federation_sdk.py"
-      ],
-      "repo": "liceu-protocol"
-    }
-  },
-  {
     "id": "PRF-0410",
     "mechanism": {
       "commit": "a0012f3",
@@ -1087,6 +1076,19 @@
       ],
       "reexecuted_at": "2026-12-16",
       "repo": "LICEU_6.0_CONSTRUTORA_VIRTUAL"
+    }
+  },
+  {
+    "id": "PRF-0610",
+    "mechanism": {
+      "attested_by": "GitHub Actions run 50690748275, job 156417232863, repositorio laverssiera/liceu-protocol, head 2642a32, workflow cc08-prf-replay.yml: passo 'PRF-0407 o SDK abre a decisao no CORE e nomeia a recusa' success (51/51 casos corretos)",
+      "commit": "2642a32afe14d9c7e5017642cc05f1152474ab9e",
+      "content_hash": "f35d969ab9a6742b596fc1a9d20b349cb2eb72a66b728b0bebd10017c8d850eb",
+      "paths": [
+        "liceu_protocol/liceu_federation_sdk.py"
+      ],
+      "reexecuted_at": "2026-12-20",
+      "repo": "liceu-protocol"
     }
   }
 ]
