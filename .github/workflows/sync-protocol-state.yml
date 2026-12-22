@@ -1,0 +1,67 @@
+name: Sincronizar estado do Protocolo
+
+on:
+  schedule:
+    - cron: "37 * * * *"
+  repository_dispatch:
+    types: [protocol-release]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  pull-requests: write
+
+concurrency:
+  group: sync-protocol-state
+  cancel-in-progress: false
+
+jobs:
+  sync:
+    if: github.ref_name == github.event.repository.default_branch
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.event.repository.default_branch }}
+          persist-credentials: false
+      # O evento só dispara a leitura. A origem e os refs independem do payload.
+      - uses: actions/checkout@v4
+        with:
+          repository: laverssiera/liceu-protocol
+          ref: main
+          path: _protocolo
+          fetch-depth: 0
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: python -m pip install "pyyaml>=6.0" "jsonschema>=4.0"
+      - name: Regenerar e conferir com o mesmo checkout oficial
+        id: snapshot
+        shell: bash
+        run: |
+          python scripts/gerar_estado.py --protocolo _protocolo
+          python scripts/gerar_estado.py --protocolo _protocolo --conferir
+          tag=$(jq -er '.protocolo.tag_publicada.ref' estado.json)
+          [[ "$tag" =~ ^v[0-9]+\.[0-9]+\.[0-9]+$ ]]
+          echo "tag=$tag" >> "$GITHUB_OUTPUT"
+          if ! git diff --quiet -- estado.json; then
+            echo "changed=true" >> "$GITHUB_OUTPUT"
+          fi
+      # PROTOCOL_SYNC_TOKEN permite disparar a CI de pull_request. Com o token
+      # padrão, habilite a criação de PRs por Actions nas opções do repositório.
+      - name: Abrir ou atualizar o PR do estado
+        if: steps.snapshot.outputs.changed == 'true'
+        uses: peter-evans/create-pull-request@v7
+        with:
+          token: ${{ secrets.PROTOCOL_SYNC_TOKEN || github.token }}
+          base: ${{ github.event.repository.default_branch }}
+          branch: automation/sync-protocol-state
+          add-paths: estado.json
+          commit-message: "Regenerar estado do Protocolo ${{ steps.snapshot.outputs.tag }}"
+          title: "Sincronizar estado do Protocolo ${{ steps.snapshot.outputs.tag }}"
+          body: |
+            Snapshot derivado da última tag e de main de laverssiera/liceu-protocol
+            com scripts/gerar_estado.py. A conferência byte a byte passou.
+            [Execução](${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }})
