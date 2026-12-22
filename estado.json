@@ -4,15 +4,15 @@
   "protocolo": {
     "origem": "https://github.com/laverssiera/liceu-protocol",
     "tag_publicada": {
-      "ref": "v0.33.0",
-      "commit": "1c98bd7900bc31ffaa6919774dbb66a00bf62a59",
-      "commit_data": "2026-12-13T19:22:31-03:00",
+      "ref": "v0.34.0",
+      "commit": "cac84d662109b172daac04d51983ad571913436c",
+      "commit_data": "2026-12-21T09:05:28-03:00",
       "versao": {
         "constitution": "1.18.0",
-        "conformance_kit": "0.33.0",
-        "registry_checker": "1.13.0",
-        "federation_sdk": "0.7.0",
-        "package_date": "2026-12-13"
+        "conformance_kit": "0.34.0",
+        "registry_checker": "1.14.0",
+        "federation_sdk": "0.8.0",
+        "package_date": "2026-12-21"
       },
       "event_registry_versao": "1.11.0",
       "particao": {
@@ -140,9 +140,9 @@
       ],
       "verificador": {
         "executado": true,
-        "registry_checker": "1.13.0",
-        "propriedades_sustentadas": 21,
-        "verificadas": 25,
+        "registry_checker": "1.14.0",
+        "propriedades_sustentadas": 23,
+        "verificadas": 27,
         "detectores_disparados": 4,
         "disparados_por_nivel": {
           "AVISO": 4
@@ -151,14 +151,14 @@
     },
     "main": {
       "ref": "main",
-      "commit": "1c98bd7900bc31ffaa6919774dbb66a00bf62a59",
-      "commit_data": "2026-12-13T19:22:31-03:00",
+      "commit": "e2993467da1577a803629aaa03574cd6d4e06371",
+      "commit_data": "2026-12-21T22:59:32-03:00",
       "versao": {
         "constitution": "1.18.0",
-        "conformance_kit": "0.33.0",
-        "registry_checker": "1.13.0",
-        "federation_sdk": "0.7.0",
-        "package_date": "2026-12-13"
+        "conformance_kit": "0.34.0",
+        "registry_checker": "1.14.0",
+        "federation_sdk": "0.8.0",
+        "package_date": "2026-12-21"
       },
       "event_registry_versao": "1.11.0",
       "particao": {
@@ -286,9 +286,9 @@
       ],
       "verificador": {
         "executado": true,
-        "registry_checker": "1.13.0",
-        "propriedades_sustentadas": 21,
-        "verificadas": 25,
+        "registry_checker": "1.14.0",
+        "propriedades_sustentadas": 23,
+        "verificadas": 27,
         "detectores_disparados": 4,
         "disparados_por_nivel": {
           "AVISO": 4
@@ -298,10 +298,10 @@
   },
   "provas": {
     "medido": true,
-    "sha256": "71411203ce526c0e1dd21d10004f3416195207f1096850babb0672aeb39b4715",
+    "sha256": "c3ac62ff77a6ce203f786ff848600fa8b510f28e64de31657c872ee1d90c00fe",
     "registros": 83,
-    "com_reexecuted_at": 27,
-    "com_attested_by": 27
+    "com_reexecuted_at": 30,
+    "com_attested_by": 30
   },
   "autoridade": {
     "epoca_vigente": null,
