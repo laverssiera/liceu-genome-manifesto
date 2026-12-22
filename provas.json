@@ -11,18 +11,6 @@
     }
   },
   {
-    "id": "PRF-0008",
-    "mechanism": {
-      "commit": "9037c74",
-      "content_hash": "918c4a7676a1d37dce32050200b28636f117145065ce56bdf1462c115bf82ef2",
-      "paths": [
-        "cv-backend-core/app/services/payload_refs.py",
-        "cv-backend-core/tests/test_payload_refs.py"
-      ],
-      "repo": "LICEU_6.0_CONSTRUTORA_VIRTUAL"
-    }
-  },
-  {
     "id": "PRF-0011",
     "mechanism": {
       "commit": "9037c74",
@@ -565,57 +553,6 @@
     }
   },
   {
-    "id": "PRF-0481",
-    "mechanism": {
-      "commit": "d683c94",
-      "content_hash": "45f9e5779fe2dcc572c8e054532df0981f8abfaf72b67c41f1879c6c68791f0e",
-      "paths": [
-        "runtime/planning_state_call_site.py",
-        "scripts/elo1_act.py",
-        "tests/test_elo1_act_cli.py"
-      ],
-      "repo": "Archimedes-ImobTech-LICEU-6.0-"
-    }
-  },
-  {
-    "id": "PRF-0482",
-    "mechanism": {
-      "commit": "d683c94",
-      "content_hash": "80ebb68fdcde3c89ba890434424e1f73c97c5c7102f7ce3dd6f99dbb1c125ae8",
-      "paths": [
-        "runtime/planning_state_call_site.py",
-        "tests/test_planning_state_call_site.py"
-      ],
-      "repo": "Archimedes-ImobTech-LICEU-6.0-"
-    }
-  },
-  {
-    "id": "PRF-0483",
-    "mechanism": {
-      "commit": "d683c94",
-      "content_hash": "791215e43ba3d6ffe36f9076ce012406b070529e820f3b537f30f5cc260ecda0",
-      "paths": [
-        "runtime/planning_state_call_site.py",
-        "runtime/authority_kernel.py",
-        "tests/test_planning_state_call_site.py"
-      ],
-      "repo": "Archimedes-ImobTech-LICEU-6.0-"
-    }
-  },
-  {
-    "id": "PRF-0484",
-    "mechanism": {
-      "commit": "d683c94",
-      "content_hash": "9af77dfac1c3461e325aa3d31fe354fffc4137fa87876a63464ba758713ea4a3",
-      "paths": [
-        "runtime/planning_state_call_site.py",
-        "tests/test_planning_state_call_site.py",
-        "tests/test_planning_state_publish.py"
-      ],
-      "repo": "Archimedes-ImobTech-LICEU-6.0-"
-    }
-  },
-  {
     "id": "PRF-0485",
     "mechanism": {
       "commit": "5ceced4",
@@ -1041,20 +978,6 @@
     }
   },
   {
-    "id": "PRF-0602",
-    "mechanism": {
-      "attested_by": "GitHub Actions run 49808999650, job 153460710767, repositorio laverssiera/LICEU_6.0_CONSTRUTORA_VIRTUAL, head 02d6846, workflow cc72-prf-replay.yml: step 'PRF-0395 fato sem epoca, os quatro casos da fase 2' success (4 passed, 16 deselected, 1 warning in 2.00s)",
-      "commit": "02d6846b15c5ee7ddb8512bd09aeb1ee27ff9597",
-      "content_hash": "2b7bfa118902cf1bd974ab46fac5d0d7e9740e370c5bd3cd2e02cf958bbccfeb",
-      "paths": [
-        "cv-backend-core/app/services/boundary_conformance.py",
-        "cv-backend-core/tests/test_boundary_conformance.py"
-      ],
-      "reexecuted_at": "2026-12-16",
-      "repo": "LICEU_6.0_CONSTRUTORA_VIRTUAL"
-    }
-  },
-  {
     "id": "PRF-0610",
     "mechanism": {
       "attested_by": "GitHub Actions run 50690748275, job 156417232863, repositorio laverssiera/liceu-protocol, head 2642a32, workflow cc08-prf-replay.yml: passo 'PRF-0407 o SDK abre a decisao no CORE e nomeia a recusa' success (51/51 casos corretos)",
@@ -1093,6 +1016,93 @@
       ],
       "reexecuted_at": "2026-12-21",
       "repo": "HUB-BACKOFICE-LICEU-6.0"
+    }
+  },
+  {
+    "id": "PRF-0613",
+    "mechanism": {
+      "attested_by": "GitHub Actions run 50949113972, job 157283812407, repositorio laverssiera/Archimedes-ImobTech-LICEU-6.0-, head 1f89e4c, workflow cc08-prf-replay.yml: passo 'PRF-0481 propor nao contradiz o estudo que propoe' success (1 passed, 7 deselected)",
+      "commit": "1f89e4cd9215e15e519ed7fd3eb3c65338e60739",
+      "content_hash": "e4c893d2c1d0819d56896c972ad641db35592deee4f567bad21142ebba668906",
+      "paths": [
+        "runtime/planning_state_call_site.py",
+        "scripts/elo1_act.py",
+        "tests/test_elo1_act_cli.py"
+      ],
+      "reexecuted_at": "2026-12-21",
+      "repo": "Archimedes-ImobTech-LICEU-6.0-"
+    }
+  },
+  {
+    "id": "PRF-0614",
+    "mechanism": {
+      "attested_by": "GitHub Actions run 50949113972, job 157283812407, repositorio laverssiera/Archimedes-ImobTech-LICEU-6.0-, head 1f89e4c, workflow cc08-prf-replay.yml: passo 'PRF-0482 a evidencia amarra a versao promovida' success (1 passed, 42 deselected)",
+      "commit": "1f89e4cd9215e15e519ed7fd3eb3c65338e60739",
+      "content_hash": "7a7399e154e54def6b4a93a023b5dfb34343bdad81e0ebb965950da78284ffa9",
+      "paths": [
+        "runtime/planning_state_call_site.py",
+        "tests/test_planning_state_call_site.py"
+      ],
+      "reexecuted_at": "2026-12-21",
+      "repo": "Archimedes-ImobTech-LICEU-6.0-"
+    }
+  },
+  {
+    "id": "PRF-0615",
+    "mechanism": {
+      "attested_by": "GitHub Actions run 50949113972, job 157283812407, repositorio laverssiera/Archimedes-ImobTech-LICEU-6.0-, head 1f89e4c, workflow cc08-prf-replay.yml: passo 'PRF-0483 repetir o ato sob outra epoca so com afirmacao gravada' success (9 passed, 34 deselected)",
+      "commit": "1f89e4cd9215e15e519ed7fd3eb3c65338e60739",
+      "content_hash": "80f984a56620e29c50d491a5f26b48c43e6f0e7b0bebd801d6b1b49cea087896",
+      "paths": [
+        "runtime/planning_state_call_site.py",
+        "runtime/authority_kernel.py",
+        "tests/test_planning_state_call_site.py"
+      ],
+      "reexecuted_at": "2026-12-21",
+      "repo": "Archimedes-ImobTech-LICEU-6.0-"
+    }
+  },
+  {
+    "id": "PRF-0616",
+    "mechanism": {
+      "attested_by": "GitHub Actions run 50949113972, job 157283812407, repositorio laverssiera/Archimedes-ImobTech-LICEU-6.0-, head 1f89e4c, workflow cc08-prf-replay.yml: passo 'PRF-0484 os tres casos de escala do elo 1' success (3 passed, 40 deselected)",
+      "commit": "1f89e4cd9215e15e519ed7fd3eb3c65338e60739",
+      "content_hash": "e8056cac19ad6708fffee7191c3cf93138bbb301f717901d1e32fe9ae02b5da3",
+      "paths": [
+        "runtime/planning_state_call_site.py",
+        "tests/test_planning_state_call_site.py",
+        "tests/test_planning_state_publish.py"
+      ],
+      "reexecuted_at": "2026-12-21",
+      "repo": "Archimedes-ImobTech-LICEU-6.0-"
+    }
+  },
+  {
+    "id": "PRF-0617",
+    "mechanism": {
+      "attested_by": "GitHub Actions run 50936391762, job 157241243965, repositorio laverssiera/LICEU_6.0_CONSTRUTORA_VIRTUAL, head e723d3f, workflow cc08-prf-replay.yml: passo 'PRF-0602 fato sem epoca, os quatro casos da fase 2' success (4 passed, 16 deselected)",
+      "commit": "e723d3f0e2bb6ba07452da92073dbb3624854f87",
+      "content_hash": "b76ee05d9cb61c6c374942ca231a72b8ca89682abc2aba7f7c35f422335d42ee",
+      "paths": [
+        "cv-backend-core/app/services/boundary_conformance.py",
+        "cv-backend-core/tests/test_boundary_conformance.py"
+      ],
+      "reexecuted_at": "2026-12-21",
+      "repo": "LICEU_6.0_CONSTRUTORA_VIRTUAL"
+    }
+  },
+  {
+    "id": "PRF-0618",
+    "mechanism": {
+      "attested_by": "GitHub Actions run 50936391762, job 157241243965, repositorio laverssiera/LICEU_6.0_CONSTRUTORA_VIRTUAL, head e723d3f, workflow cc08-prf-replay.yml: passo 'PRF-0008 o boundary resolve resolvable_refs por tipo e produtor' success (11 passed)",
+      "commit": "e723d3f0e2bb6ba07452da92073dbb3624854f87",
+      "content_hash": "6d520bbc5c3a04b95ae2396430587af07c85c7f396b6facb23484321d9e451ae",
+      "paths": [
+        "cv-backend-core/app/services/payload_refs.py",
+        "cv-backend-core/tests/test_payload_refs.py"
+      ],
+      "reexecuted_at": "2026-12-21",
+      "repo": "LICEU_6.0_CONSTRUTORA_VIRTUAL"
     }
   }
 ]
