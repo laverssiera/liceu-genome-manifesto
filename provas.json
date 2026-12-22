@@ -1078,20 +1078,6 @@
     }
   },
   {
-    "id": "PRF-0617",
-    "mechanism": {
-      "attested_by": "GitHub Actions run 50936391762, job 157241243965, repositorio laverssiera/LICEU_6.0_CONSTRUTORA_VIRTUAL, head e723d3f, workflow cc08-prf-replay.yml: passo 'PRF-0602 fato sem epoca, os quatro casos da fase 2' success (4 passed, 16 deselected)",
-      "commit": "e723d3f0e2bb6ba07452da92073dbb3624854f87",
-      "content_hash": "b76ee05d9cb61c6c374942ca231a72b8ca89682abc2aba7f7c35f422335d42ee",
-      "paths": [
-        "cv-backend-core/app/services/boundary_conformance.py",
-        "cv-backend-core/tests/test_boundary_conformance.py"
-      ],
-      "reexecuted_at": "2026-12-21",
-      "repo": "LICEU_6.0_CONSTRUTORA_VIRTUAL"
-    }
-  },
-  {
     "id": "PRF-0618",
     "mechanism": {
       "attested_by": "GitHub Actions run 50936391762, job 157241243965, repositorio laverssiera/LICEU_6.0_CONSTRUTORA_VIRTUAL, head e723d3f, workflow cc08-prf-replay.yml: passo 'PRF-0008 o boundary resolve resolvable_refs por tipo e produtor' success (11 passed)",
@@ -1102,6 +1088,20 @@
         "cv-backend-core/tests/test_payload_refs.py"
       ],
       "reexecuted_at": "2026-12-21",
+      "repo": "LICEU_6.0_CONSTRUTORA_VIRTUAL"
+    }
+  },
+  {
+    "id": "PRF-0619",
+    "mechanism": {
+      "attested_by": "GitHub Actions run 51135132320, job 157915881133, repositorio laverssiera/LICEU_6.0_CONSTRUTORA_VIRTUAL, head 3915ec7, workflow cc08-prf-replay.yml: passo 'PRF-0602 fato sem epoca, os quatro casos da fase 2' success (4 passed, 16 deselected)",
+      "commit": "3915ec7b405dda0eb3e0763beaf203d4f56c96d1",
+      "content_hash": "8414b16e7387a0c6c32c3d33a89f55b3f8c525680bdbfb6d42f61bd2aed23de4",
+      "paths": [
+        "cv-backend-core/app/services/boundary_conformance.py",
+        "cv-backend-core/tests/test_boundary_conformance.py"
+      ],
+      "reexecuted_at": "2026-12-22",
       "repo": "LICEU_6.0_CONSTRUTORA_VIRTUAL"
     }
   }
