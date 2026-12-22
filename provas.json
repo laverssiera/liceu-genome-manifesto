@@ -515,30 +515,6 @@
     }
   },
   {
-    "id": "PRF-0392",
-    "mechanism": {
-      "commit": "c83726f",
-      "content_hash": "3e832e469ea0986305d7566892b16b9a43a919420c258361d8a23be6a7567aae",
-      "paths": [
-        "app/federation/planning_request_publisher.py",
-        "tests/test_contract_reality_check.py"
-      ],
-      "repo": "HUB-BACKOFICE-LICEU-6.0"
-    }
-  },
-  {
-    "id": "PRF-0393",
-    "mechanism": {
-      "commit": "c83726f",
-      "content_hash": "3e832e469ea0986305d7566892b16b9a43a919420c258361d8a23be6a7567aae",
-      "paths": [
-        "app/federation/planning_request_publisher.py",
-        "tests/test_contract_reality_check.py"
-      ],
-      "repo": "HUB-BACKOFICE-LICEU-6.0"
-    }
-  },
-  {
     "id": "PRF-0402",
     "mechanism": {
       "commit": "c60ab6a",
@@ -1089,6 +1065,34 @@
       ],
       "reexecuted_at": "2026-12-20",
       "repo": "liceu-protocol"
+    }
+  },
+  {
+    "id": "PRF-0611",
+    "mechanism": {
+      "attested_by": "GitHub Actions run 50862958682, job 157230847110, repositorio laverssiera/HUB-BACKOFICE-LICEU-6.0, head 86bcdd3, workflow cc08-prf-replay.yml: passo 'PRF-0392 o vocabulario do produtor nao e maior que o do contrato' success (1 passed)",
+      "commit": "86bcdd3a03991a4424b205cb6f7672ae197b3409",
+      "content_hash": "9ec8f0de70b3ba5a1e14a9020d21a73b6ea36f52c0f246cbd1e835cdcb4d4669",
+      "paths": [
+        "app/federation/planning_request_publisher.py",
+        "tests/test_contract_reality_check.py"
+      ],
+      "reexecuted_at": "2026-12-21",
+      "repo": "HUB-BACKOFICE-LICEU-6.0"
+    }
+  },
+  {
+    "id": "PRF-0612",
+    "mechanism": {
+      "attested_by": "GitHub Actions run 50862958682, job 157230847110, repositorio laverssiera/HUB-BACKOFICE-LICEU-6.0, head 86bcdd3, workflow cc08-prf-replay.yml: passo 'PRF-0393 a frase curta e recusada pelo produtor com motivo nomeado' success (1 passed)",
+      "commit": "86bcdd3a03991a4424b205cb6f7672ae197b3409",
+      "content_hash": "9ec8f0de70b3ba5a1e14a9020d21a73b6ea36f52c0f246cbd1e835cdcb4d4669",
+      "paths": [
+        "app/federation/planning_request_publisher.py",
+        "tests/test_contract_reality_check.py"
+      ],
+      "reexecuted_at": "2026-12-21",
+      "repo": "HUB-BACKOFICE-LICEU-6.0"
     }
   }
 ]
