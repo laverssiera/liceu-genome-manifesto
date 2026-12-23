@@ -553,30 +553,6 @@
     }
   },
   {
-    "id": "PRF-0485",
-    "mechanism": {
-      "commit": "5ceced4",
-      "content_hash": "8180c3aef501cb64109b6cbde718c6673b276170c00e215023bb972e7896c6e8",
-      "paths": [
-        "cefeida/backend/federation/evidence_publisher.py",
-        "cefeida/backend/tests/test_evidence_publisher.py"
-      ],
-      "repo": "3C273-Analytics-Data-Science"
-    }
-  },
-  {
-    "id": "PRF-0486",
-    "mechanism": {
-      "commit": "40e0224",
-      "content_hash": "aaa9268334c0e18f1e8bfec7f08eff493e4dbd7534c43a56c7201b8e47310a82",
-      "paths": [
-        "backend/federation/recommendation_publisher.py",
-        "backend/tests/test_recommendation_publisher.py"
-      ],
-      "repo": "John-Brasileiro-"
-    }
-  },
-  {
     "id": "PRF-0528",
     "mechanism": {
       "attested_by": "GitHub Actions run 46706828738, job 142855157584, repositorio laverssiera/JURIDICO-TECH, head b7dc7d7: passo 'PRF-0282 0283 o caso real segue indeterminado com as faltas nomeadas' success (1 passed in 0.09s)",
@@ -1103,6 +1079,34 @@
       ],
       "reexecuted_at": "2026-12-22",
       "repo": "LICEU_6.0_CONSTRUTORA_VIRTUAL"
+    }
+  },
+  {
+    "id": "PRF-0620",
+    "mechanism": {
+      "attested_by": "GitHub Actions run 51134160250, job 157912472785, repositorio laverssiera/3C273-Analytics-Data-Science, head 3e237bb, workflow cc08-prf-replay.yml: passo 'PRF-0485 o fato do elo 2 carrega a escala lida na causa' success (5 passed, 35 deselected)",
+      "commit": "3e237bb88dedd711c0a7a348dbfbb0571a1919fa",
+      "content_hash": "30d619ba652f53a3934c242e7257261e330717ebe26bc146e7561d154fdbbdfa",
+      "paths": [
+        "cefeida/backend/federation/evidence_publisher.py",
+        "cefeida/backend/tests/test_evidence_publisher.py"
+      ],
+      "reexecuted_at": "2026-12-22",
+      "repo": "3C273-Analytics-Data-Science"
+    }
+  },
+  {
+    "id": "PRF-0621",
+    "mechanism": {
+      "attested_by": "GitHub Actions run 51134185888, job 157912560792, repositorio laverssiera/John-Brasileiro-, head b3cfaf9, workflow cc08-prf-replay.yml: passo 'PRF-0486 o fato do elo 3 carrega a escala lida na causa' success (3 passed, 26 deselected)",
+      "commit": "b3cfaf9e9087c2c2d8a8e07b5c91e2c7a1197e13",
+      "content_hash": "187afc469f481b789e00542543b331a4fd9d1d5d8cee2ea64662339fc0673609",
+      "paths": [
+        "backend/federation/recommendation_publisher.py",
+        "backend/tests/test_recommendation_publisher.py"
+      ],
+      "reexecuted_at": "2026-12-22",
+      "repo": "John-Brasileiro-"
     }
   }
 ]
