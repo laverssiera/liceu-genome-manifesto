@@ -4,159 +4,13 @@
   "protocolo": {
     "origem": "https://github.com/laverssiera/liceu-protocol",
     "tag_publicada": {
-      "ref": "v0.34.1",
-      "commit": "6c97fc4555caa109d697afdc3d03bfd0752d72aa",
-      "commit_data": "2026-12-22T15:18:27-03:00",
+      "ref": "v0.35.0",
+      "commit": "e89f302e9f220647ebc284a4ac10423f89bbc9e5",
+      "commit_data": "2026-12-24T20:43:57-03:00",
       "versao": {
         "constitution": "1.18.0",
-        "conformance_kit": "0.34.1",
-        "registry_checker": "1.14.0",
-        "federation_sdk": "0.8.0",
-        "package_date": "2026-12-21"
-      },
-      "event_registry_versao": "1.11.0",
-      "particao": {
-        "posicoes": 5,
-        "antecedentes": 2,
-        "fora_da_cadeia": 6,
-        "total": 13,
-        "ordem": [
-          "archimedes.planning.state.authoritative",
-          "cefeida.evidence.published",
-          "john.recommendation.generated",
-          "anchor.authorization.granted",
-          "opera.execution.created"
-        ]
-      },
-      "teto": {
-        "implementados_nas_posicoes": 1,
-        "posicoes": 5
-      },
-      "eventos": [
-        {
-          "event_type": "archimedes.planning.proposal.published",
-          "implementation_status": "DECLARED_BUT_NOT_IMPLEMENTED",
-          "posicao_na_cadeia": null,
-          "precede_elo": 1,
-          "natureza": "ETAPA_INTERNA_DO_ELO_1",
-          "conformance_tests": 0
-        },
-        {
-          "event_type": "archimedes.planning.state.authoritative",
-          "implementation_status": "IMPLEMENTED",
-          "posicao_na_cadeia": 1,
-          "precede_elo": null,
-          "natureza": null,
-          "conformance_tests": 1
-        },
-        {
-          "event_type": "cefeida.evidence.published",
-          "implementation_status": "DECLARED_BUT_NOT_IMPLEMENTED",
-          "posicao_na_cadeia": 2,
-          "precede_elo": null,
-          "natureza": null,
-          "conformance_tests": 0
-        },
-        {
-          "event_type": "john.recommendation.generated",
-          "implementation_status": "DECLARED_WRONG_OWNER",
-          "posicao_na_cadeia": 3,
-          "precede_elo": null,
-          "natureza": null,
-          "conformance_tests": 0
-        },
-        {
-          "event_type": "anchor.authorization.granted",
-          "implementation_status": "DECLARED_BUT_NOT_IMPLEMENTED",
-          "posicao_na_cadeia": 4,
-          "precede_elo": null,
-          "natureza": null,
-          "conformance_tests": 0
-        },
-        {
-          "event_type": "opera.execution.created",
-          "implementation_status": "DECLARED_BUT_NOT_IMPLEMENTED",
-          "posicao_na_cadeia": 5,
-          "precede_elo": null,
-          "natureza": null,
-          "conformance_tests": 0
-        },
-        {
-          "event_type": "authority.human.decision.recorded",
-          "implementation_status": "NAO_INICIADA",
-          "posicao_na_cadeia": null,
-          "precede_elo": null,
-          "natureza": "RAMIFICACAO_DE_CONTINGENCIA",
-          "conformance_tests": 0
-        },
-        {
-          "event_type": "legal.admissibility.assessed",
-          "implementation_status": "DECLARED_BUT_NOT_IMPLEMENTED",
-          "posicao_na_cadeia": null,
-          "precede_elo": null,
-          "natureza": "PARECER_TRANSVERSAL",
-          "conformance_tests": 0
-        },
-        {
-          "event_type": "hub.planning.requested",
-          "implementation_status": "DECLARED_BUT_NOT_IMPLEMENTED",
-          "posicao_na_cadeia": null,
-          "precede_elo": 1,
-          "natureza": "FATO_DE_INTERACAO",
-          "conformance_tests": 0
-        },
-        {
-          "event_type": "authority.fencing.rejected",
-          "implementation_status": "EMITIDO_COMO_AUDITORIA_NAO_COMO_FATO",
-          "posicao_na_cadeia": null,
-          "precede_elo": null,
-          "natureza": "AUDITORIA_DO_PLANO_DE_AUTORIDADE",
-          "conformance_tests": 0
-        },
-        {
-          "event_type": "authority.epoch.promoted",
-          "implementation_status": "EMITIDO_COMO_AUDITORIA_NAO_COMO_FATO",
-          "posicao_na_cadeia": null,
-          "precede_elo": null,
-          "natureza": "AUDITORIA_DO_PLANO_DE_AUTORIDADE",
-          "conformance_tests": 0
-        },
-        {
-          "event_type": "authority.witness.attested",
-          "implementation_status": "EMITIDO_COMO_AUDITORIA_NAO_COMO_FATO",
-          "posicao_na_cadeia": null,
-          "precede_elo": null,
-          "natureza": "AUDITORIA_DO_PLANO_DE_AUTORIDADE",
-          "conformance_tests": 0
-        },
-        {
-          "event_type": "authority.human_escalation",
-          "implementation_status": "EMITIDO_COMO_AUDITORIA_NAO_COMO_FATO",
-          "posicao_na_cadeia": null,
-          "precede_elo": null,
-          "natureza": "AUDITORIA_DO_PLANO_DE_AUTORIDADE",
-          "conformance_tests": 0
-        }
-      ],
-      "verificador": {
-        "executado": true,
-        "registry_checker": "1.14.0",
-        "propriedades_sustentadas": 23,
-        "verificadas": 27,
-        "detectores_disparados": 4,
-        "disparados_por_nivel": {
-          "AVISO": 4
-        }
-      }
-    },
-    "main": {
-      "ref": "main",
-      "commit": "05bc568238b11c7af8acd531902f2928adbfa91d",
-      "commit_data": "2026-12-24T17:47:31-03:00",
-      "versao": {
-        "constitution": "1.18.0",
-        "conformance_kit": "0.34.3",
-        "registry_checker": "1.16.0",
+        "conformance_kit": "0.35.0",
+        "registry_checker": "1.17.0",
         "federation_sdk": "0.8.0",
         "package_date": "2026-12-24"
       },
@@ -286,9 +140,155 @@
       ],
       "verificador": {
         "executado": true,
-        "registry_checker": "1.16.0",
-        "propriedades_sustentadas": 25,
-        "verificadas": 30,
+        "registry_checker": "1.17.0",
+        "propriedades_sustentadas": 26,
+        "verificadas": 31,
+        "detectores_disparados": 5,
+        "disparados_por_nivel": {
+          "AVISO": 5
+        }
+      }
+    },
+    "main": {
+      "ref": "main",
+      "commit": "e89f302e9f220647ebc284a4ac10423f89bbc9e5",
+      "commit_data": "2026-12-24T20:43:57-03:00",
+      "versao": {
+        "constitution": "1.18.0",
+        "conformance_kit": "0.35.0",
+        "registry_checker": "1.17.0",
+        "federation_sdk": "0.8.0",
+        "package_date": "2026-12-24"
+      },
+      "event_registry_versao": "1.12.0",
+      "particao": {
+        "posicoes": 5,
+        "antecedentes": 2,
+        "fora_da_cadeia": 6,
+        "total": 13,
+        "ordem": [
+          "archimedes.planning.state.authoritative",
+          "cefeida.evidence.published",
+          "john.recommendation.generated",
+          "anchor.authorization.granted",
+          "opera.execution.created"
+        ]
+      },
+      "teto": {
+        "implementados_nas_posicoes": 1,
+        "posicoes": 5
+      },
+      "eventos": [
+        {
+          "event_type": "archimedes.planning.proposal.published",
+          "implementation_status": "DECLARED_BUT_NOT_IMPLEMENTED",
+          "posicao_na_cadeia": null,
+          "precede_elo": 1,
+          "natureza": "ETAPA_INTERNA_DO_ELO_1",
+          "conformance_tests": 0
+        },
+        {
+          "event_type": "archimedes.planning.state.authoritative",
+          "implementation_status": "IMPLEMENTED",
+          "posicao_na_cadeia": 1,
+          "precede_elo": null,
+          "natureza": null,
+          "conformance_tests": 1
+        },
+        {
+          "event_type": "cefeida.evidence.published",
+          "implementation_status": "DECLARED_BUT_NOT_IMPLEMENTED",
+          "posicao_na_cadeia": 2,
+          "precede_elo": null,
+          "natureza": null,
+          "conformance_tests": 0
+        },
+        {
+          "event_type": "john.recommendation.generated",
+          "implementation_status": "DECLARED_BUT_NOT_IMPLEMENTED",
+          "posicao_na_cadeia": 3,
+          "precede_elo": null,
+          "natureza": null,
+          "conformance_tests": 0
+        },
+        {
+          "event_type": "anchor.authorization.granted",
+          "implementation_status": "DECLARED_BUT_NOT_IMPLEMENTED",
+          "posicao_na_cadeia": 4,
+          "precede_elo": null,
+          "natureza": null,
+          "conformance_tests": 0
+        },
+        {
+          "event_type": "opera.execution.created",
+          "implementation_status": "DECLARED_BUT_NOT_IMPLEMENTED",
+          "posicao_na_cadeia": 5,
+          "precede_elo": null,
+          "natureza": null,
+          "conformance_tests": 0
+        },
+        {
+          "event_type": "authority.human.decision.recorded",
+          "implementation_status": "NAO_INICIADA",
+          "posicao_na_cadeia": null,
+          "precede_elo": null,
+          "natureza": "RAMIFICACAO_DE_CONTINGENCIA",
+          "conformance_tests": 0
+        },
+        {
+          "event_type": "legal.admissibility.assessed",
+          "implementation_status": "DECLARED_BUT_NOT_IMPLEMENTED",
+          "posicao_na_cadeia": null,
+          "precede_elo": null,
+          "natureza": "PARECER_TRANSVERSAL",
+          "conformance_tests": 0
+        },
+        {
+          "event_type": "hub.planning.requested",
+          "implementation_status": "DECLARED_BUT_NOT_IMPLEMENTED",
+          "posicao_na_cadeia": null,
+          "precede_elo": 1,
+          "natureza": "FATO_DE_INTERACAO",
+          "conformance_tests": 0
+        },
+        {
+          "event_type": "authority.fencing.rejected",
+          "implementation_status": "EMITIDO_COMO_AUDITORIA_NAO_COMO_FATO",
+          "posicao_na_cadeia": null,
+          "precede_elo": null,
+          "natureza": "AUDITORIA_DO_PLANO_DE_AUTORIDADE",
+          "conformance_tests": 0
+        },
+        {
+          "event_type": "authority.epoch.promoted",
+          "implementation_status": "EMITIDO_COMO_AUDITORIA_NAO_COMO_FATO",
+          "posicao_na_cadeia": null,
+          "precede_elo": null,
+          "natureza": "AUDITORIA_DO_PLANO_DE_AUTORIDADE",
+          "conformance_tests": 0
+        },
+        {
+          "event_type": "authority.witness.attested",
+          "implementation_status": "EMITIDO_COMO_AUDITORIA_NAO_COMO_FATO",
+          "posicao_na_cadeia": null,
+          "precede_elo": null,
+          "natureza": "AUDITORIA_DO_PLANO_DE_AUTORIDADE",
+          "conformance_tests": 0
+        },
+        {
+          "event_type": "authority.human_escalation",
+          "implementation_status": "EMITIDO_COMO_AUDITORIA_NAO_COMO_FATO",
+          "posicao_na_cadeia": null,
+          "precede_elo": null,
+          "natureza": "AUDITORIA_DO_PLANO_DE_AUTORIDADE",
+          "conformance_tests": 0
+        }
+      ],
+      "verificador": {
+        "executado": true,
+        "registry_checker": "1.17.0",
+        "propriedades_sustentadas": 26,
+        "verificadas": 31,
         "detectores_disparados": 5,
         "disparados_por_nivel": {
           "AVISO": 5
