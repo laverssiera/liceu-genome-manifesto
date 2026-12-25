@@ -895,20 +895,6 @@
     }
   },
   {
-    "id": "PRF-0621",
-    "mechanism": {
-      "attested_by": "GitHub Actions run 51134185888, job 157912560792, repositorio laverssiera/John-Brasileiro-, head b3cfaf9, workflow cc08-prf-replay.yml: passo 'PRF-0486 o fato do elo 3 carrega a escala lida na causa' success (3 passed, 26 deselected)",
-      "commit": "b3cfaf9e9087c2c2d8a8e07b5c91e2c7a1197e13",
-      "content_hash": "187afc469f481b789e00542543b331a4fd9d1d5d8cee2ea64662339fc0673609",
-      "paths": [
-        "backend/federation/recommendation_publisher.py",
-        "backend/tests/test_recommendation_publisher.py"
-      ],
-      "reexecuted_at": "2026-12-22",
-      "repo": "John-Brasileiro-"
-    }
-  },
-  {
     "id": "PRF-0630",
     "mechanism": {
       "attested_by": "GitHub Actions run 51219301038, job 158205077514, repositorio laverssiera/3C273-Analytics-Data-Science, head 4646786, workflow cc08-prf-replay.yml: passo 'PRF-0391 o cefeida recusa o que o contrato proibe' success (1 passed, 3 deselected)",
@@ -1109,6 +1095,20 @@
       ],
       "reexecuted_at": "2026-12-24",
       "repo": "LICEU_6.0_CONSTRUTORA_VIRTUAL"
+    }
+  },
+  {
+    "id": "PRF-0660",
+    "mechanism": {
+      "attested_by": "GitHub Actions run 51795825617, job 160127504163, repositorio laverssiera/John-Brasileiro-, head 27ece53, workflow cc08-prf-replay.yml: passo 'PRF-0486 o fato do elo 3 carrega a escala lida na causa' success (3 passed, 26 deselected)",
+      "commit": "27ece53b4f33906aaddc5e049da0e5276aa7a2ff",
+      "content_hash": "095ffd8e5330e5595763701e7a852de6e81fdb74d80497728234284bfc0b2013",
+      "paths": [
+        "backend/federation/recommendation_publisher.py",
+        "backend/tests/test_recommendation_publisher.py"
+      ],
+      "reexecuted_at": "2026-12-25",
+      "repo": "John-Brasileiro-"
     }
   }
 ]
