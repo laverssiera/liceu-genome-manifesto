@@ -909,20 +909,6 @@
     }
   },
   {
-    "id": "PRF-0648",
-    "mechanism": {
-      "attested_by": "GitHub Actions run 51703016838, job 159828706498, repositorio laverssiera/LICEU_6.0_CONSTRUTORA_VIRTUAL, head ada4a10, workflow cc08-prf-replay.yml: passo 'PRF-0602 fato sem epoca, os quatro casos da fase 2' success (4 passed, 16 deselected)",
-      "commit": "ada4a1054c3a1d1ef32c6d9711d5c0e026f8496d",
-      "content_hash": "6a0a9f840fac443d8098cc95be461cac29ddd4c2808d558079fd0d5b1b717dc4",
-      "paths": [
-        "cv-backend-core/app/services/boundary_conformance.py",
-        "cv-backend-core/tests/test_boundary_conformance.py"
-      ],
-      "reexecuted_at": "2026-12-24",
-      "repo": "LICEU_6.0_CONSTRUTORA_VIRTUAL"
-    }
-  },
-  {
     "id": "PRF-0649",
     "mechanism": {
       "attested_by": "GitHub Actions run 51703016832, job 159828706937, repositorio laverssiera/LICEU_6.0_CONSTRUTORA_VIRTUAL, head ada4a10, workflow cc72-prf-replay.yml: step 'PRF-0429 testemunha nao declara o que viu' success (6 passed, 1 warning in 1.93s)",
@@ -982,21 +968,6 @@
     }
   },
   {
-    "id": "PRF-0653",
-    "mechanism": {
-      "attested_by": "recibo de LABORATORIO docs/evidence/2026-12-24-tipo-da-causa-laboratorio-token-ligado.json: rodada local, execucao NAO atestada por terceiro; artefatos gravados no liceu-genome com sha256",
-      "commit": "ada4a1054c3a1d1ef32c6d9711d5c0e026f8496d",
-      "content_hash": "1b438b03321a1391d32850f7603f46203c4815ee0dcce9a6c8ba243b5d56a0d7",
-      "paths": [
-        "cv-backend-core/app/services/decisao_aberta.py",
-        "infra/laboratorio/prova_censo_linha_de_base.py",
-        "cv-backend-core/app/services/mae_que_atende.py"
-      ],
-      "reexecuted_at": "2026-12-24",
-      "repo": "LICEU_6.0_CONSTRUTORA_VIRTUAL"
-    }
-  },
-  {
     "id": "PRF-0654",
     "mechanism": {
       "attested_by": "recibo de LABORATORIO docs/evidence/2026-12-24-tipo-da-causa-laboratorio.json: rodada local, execucao NAO atestada por terceiro; artefatos gravados no liceu-genome com sha256",
@@ -1010,71 +981,6 @@
         "cv-backend-core/app/models/orchestration.py",
         "infra/backup/backup_core_db.sh",
         "infra/laboratorio/prova_pg16_bootstrap_backup.sh"
-      ],
-      "reexecuted_at": "2026-12-24",
-      "repo": "LICEU_6.0_CONSTRUTORA_VIRTUAL"
-    }
-  },
-  {
-    "id": "PRF-0655",
-    "mechanism": {
-      "attested_by": "recibo de LABORATORIO docs/evidence/2026-12-24-tipo-da-causa-laboratorio.json: rodada local, execucao NAO atestada por terceiro; artefatos gravados no liceu-genome com sha256",
-      "commit": "ada4a1054c3a1d1ef32c6d9711d5c0e026f8496d",
-      "content_hash": "feb331e986cf45b0ec6f613281b9fb1919a3596d532b3a6dea7fa7f36b715bab",
-      "paths": [
-        "cv-backend-core/app/main.py",
-        "cv-backend-core/app/services/arrival_census.py",
-        "cv-backend-core/app/models/arrival_census.py",
-        "infra/laboratorio/lab.sh",
-        "infra/laboratorio/prova_censo_linha_de_base.py"
-      ],
-      "reexecuted_at": "2026-12-24",
-      "repo": "LICEU_6.0_CONSTRUTORA_VIRTUAL"
-    }
-  },
-  {
-    "id": "PRF-0656",
-    "mechanism": {
-      "attested_by": "recibo de LABORATORIO docs/evidence/2026-12-24-tipo-da-causa-laboratorio.json: rodada local, execucao NAO atestada por terceiro; artefatos gravados no liceu-genome com sha256",
-      "commit": "ada4a1054c3a1d1ef32c6d9711d5c0e026f8496d",
-      "content_hash": "feb331e986cf45b0ec6f613281b9fb1919a3596d532b3a6dea7fa7f36b715bab",
-      "paths": [
-        "cv-backend-core/app/main.py",
-        "cv-backend-core/app/services/arrival_census.py",
-        "cv-backend-core/app/models/arrival_census.py",
-        "infra/laboratorio/lab.sh",
-        "infra/laboratorio/prova_censo_linha_de_base.py"
-      ],
-      "reexecuted_at": "2026-12-24",
-      "repo": "LICEU_6.0_CONSTRUTORA_VIRTUAL"
-    }
-  },
-  {
-    "id": "PRF-0657",
-    "mechanism": {
-      "attested_by": "recibo de LABORATORIO docs/evidence/2026-12-24-tipo-da-causa-laboratorio.json: rodada local, execucao NAO atestada por terceiro; artefatos gravados no liceu-genome com sha256",
-      "commit": "ada4a1054c3a1d1ef32c6d9711d5c0e026f8496d",
-      "content_hash": "feb331e986cf45b0ec6f613281b9fb1919a3596d532b3a6dea7fa7f36b715bab",
-      "paths": [
-        "cv-backend-core/app/main.py",
-        "cv-backend-core/app/services/arrival_census.py",
-        "cv-backend-core/app/models/arrival_census.py",
-        "infra/laboratorio/lab.sh",
-        "infra/laboratorio/prova_censo_linha_de_base.py"
-      ],
-      "reexecuted_at": "2026-12-24",
-      "repo": "LICEU_6.0_CONSTRUTORA_VIRTUAL"
-    }
-  },
-  {
-    "id": "PRF-0658",
-    "mechanism": {
-      "attested_by": "recibo de LABORATORIO docs/evidence/2026-12-24-tipo-da-causa-laboratorio.json: rodada local, execucao NAO atestada por terceiro; artefatos gravados no liceu-genome com sha256",
-      "commit": "ada4a1054c3a1d1ef32c6d9711d5c0e026f8496d",
-      "content_hash": "4a040d7a8946f203bb8fe5e02c98e0a0994291dbc337892e7c1ee870bd828256",
-      "paths": [
-        "cv-backend-core/app/main.py",
-        "infra/laboratorio/prova_censo_linha_de_base.py"
       ],
       "reexecuted_at": "2026-12-24",
       "repo": "LICEU_6.0_CONSTRUTORA_VIRTUAL"
@@ -1109,6 +1015,100 @@
       ],
       "reexecuted_at": "2026-12-25",
       "repo": "John-Brasileiro-"
+    }
+  },
+  {
+    "id": "PRF-0661",
+    "mechanism": {
+      "attested_by": "GitHub Actions run 51819260390, job 160202117855, repositorio laverssiera/LICEU_6.0_CONSTRUTORA_VIRTUAL, head 3447fc6, workflow cc08-prf-replay.yml: passo 'PRF-0602 fato sem epoca, os quatro casos da fase 2' success (4 passed, 16 deselected)",
+      "commit": "3447fc62d5f8d0275a1e9026739d3f8028226f82",
+      "content_hash": "f7db420a06107207464f2784dbbd695acc05848540d427fb136561f2a4da2a08",
+      "paths": [
+        "cv-backend-core/app/services/boundary_conformance.py",
+        "cv-backend-core/tests/test_boundary_conformance.py"
+      ],
+      "reexecuted_at": "2026-12-25",
+      "repo": "LICEU_6.0_CONSTRUTORA_VIRTUAL"
+    }
+  },
+  {
+    "id": "PRF-0662",
+    "mechanism": {
+      "attested_by": "recibo de LABORATORIO docs/evidence/2026-12-25-causa-da-recomendacao-laboratorio-token-ligado.json: rodada local, execucao NAO atestada por terceiro; artefatos gravados no liceu-genome com sha256",
+      "commit": "3447fc62d5f8d0275a1e9026739d3f8028226f82",
+      "content_hash": "69e27489775c9f0106cdc28872113a0c40b3e9ea927ed972623e7739bab4383a",
+      "paths": [
+        "cv-backend-core/app/services/decisao_aberta.py",
+        "infra/laboratorio/prova_censo_linha_de_base.py",
+        "cv-backend-core/app/services/mae_que_atende.py"
+      ],
+      "reexecuted_at": "2026-12-25",
+      "repo": "LICEU_6.0_CONSTRUTORA_VIRTUAL"
+    }
+  },
+  {
+    "id": "PRF-0663",
+    "mechanism": {
+      "attested_by": "recibo de LABORATORIO docs/evidence/2026-12-25-causa-da-recomendacao-laboratorio.json: rodada local, execucao NAO atestada por terceiro; artefatos gravados no liceu-genome com sha256",
+      "commit": "3447fc62d5f8d0275a1e9026739d3f8028226f82",
+      "content_hash": "356da6ba8c2ed23cecb8d144d312fb6154b9c6cf00cf04e0b20e33f1538e6d65",
+      "paths": [
+        "cv-backend-core/app/main.py",
+        "cv-backend-core/app/services/arrival_census.py",
+        "cv-backend-core/app/models/arrival_census.py",
+        "infra/laboratorio/lab.sh",
+        "infra/laboratorio/prova_censo_linha_de_base.py"
+      ],
+      "reexecuted_at": "2026-12-25",
+      "repo": "LICEU_6.0_CONSTRUTORA_VIRTUAL"
+    }
+  },
+  {
+    "id": "PRF-0664",
+    "mechanism": {
+      "attested_by": "recibo de LABORATORIO docs/evidence/2026-12-25-causa-da-recomendacao-laboratorio.json: rodada local, execucao NAO atestada por terceiro; artefatos gravados no liceu-genome com sha256",
+      "commit": "3447fc62d5f8d0275a1e9026739d3f8028226f82",
+      "content_hash": "356da6ba8c2ed23cecb8d144d312fb6154b9c6cf00cf04e0b20e33f1538e6d65",
+      "paths": [
+        "cv-backend-core/app/main.py",
+        "cv-backend-core/app/services/arrival_census.py",
+        "cv-backend-core/app/models/arrival_census.py",
+        "infra/laboratorio/lab.sh",
+        "infra/laboratorio/prova_censo_linha_de_base.py"
+      ],
+      "reexecuted_at": "2026-12-25",
+      "repo": "LICEU_6.0_CONSTRUTORA_VIRTUAL"
+    }
+  },
+  {
+    "id": "PRF-0665",
+    "mechanism": {
+      "attested_by": "recibo de LABORATORIO docs/evidence/2026-12-25-causa-da-recomendacao-laboratorio.json: rodada local, execucao NAO atestada por terceiro; artefatos gravados no liceu-genome com sha256",
+      "commit": "3447fc62d5f8d0275a1e9026739d3f8028226f82",
+      "content_hash": "356da6ba8c2ed23cecb8d144d312fb6154b9c6cf00cf04e0b20e33f1538e6d65",
+      "paths": [
+        "cv-backend-core/app/main.py",
+        "cv-backend-core/app/services/arrival_census.py",
+        "cv-backend-core/app/models/arrival_census.py",
+        "infra/laboratorio/lab.sh",
+        "infra/laboratorio/prova_censo_linha_de_base.py"
+      ],
+      "reexecuted_at": "2026-12-25",
+      "repo": "LICEU_6.0_CONSTRUTORA_VIRTUAL"
+    }
+  },
+  {
+    "id": "PRF-0666",
+    "mechanism": {
+      "attested_by": "recibo de LABORATORIO docs/evidence/2026-12-25-causa-da-recomendacao-laboratorio.json: rodada local, execucao NAO atestada por terceiro; artefatos gravados no liceu-genome com sha256",
+      "commit": "3447fc62d5f8d0275a1e9026739d3f8028226f82",
+      "content_hash": "4975b874499a8997071fd6ab4ed811bdd2d4f6bbd497a74de93483dbb7794625",
+      "paths": [
+        "cv-backend-core/app/main.py",
+        "infra/laboratorio/prova_censo_linha_de_base.py"
+      ],
+      "reexecuted_at": "2026-12-25",
+      "repo": "LICEU_6.0_CONSTRUTORA_VIRTUAL"
     }
   }
 ]
