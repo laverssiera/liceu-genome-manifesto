@@ -1110,5 +1110,22 @@
       "reexecuted_at": "2026-12-25",
       "repo": "LICEU_6.0_CONSTRUTORA_VIRTUAL"
     }
+  },
+  {
+    "id": "PRF-0676",
+    "mechanism": {
+      "attested_by": "GitHub Actions do CORE, run 51983881548, job 160726490944, head e49cc43: passos 'Rodada, reinicio do CORE e releitura' e 'Conformance C1 a C5 e M no kit vigente' success",
+      "commit": "f3e21cbe51ead452c2e606423cb1da1e75b583e8",
+      "content_hash": "cc1539f9f8d0401c154bc5d241f42e57cac56bafd1030923fb04fdad41bdd949",
+      "paths": [
+        "runtime/archimedes_state_repository.py",
+        "runtime/authority_kernel.py",
+        "runtime/planning_state_call_site.py",
+        "runtime/planning_state_publisher.py",
+        "scripts/elo1_act.py"
+      ],
+      "reexecuted_at": "2026-12-26",
+      "repo": "Archimedes-ImobTech-LICEU-6.0-"
+    }
   }
 ]
