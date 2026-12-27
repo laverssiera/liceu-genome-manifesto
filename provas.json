@@ -867,20 +867,6 @@
     }
   },
   {
-    "id": "PRF-0618",
-    "mechanism": {
-      "attested_by": "GitHub Actions run 50936391762, job 157241243965, repositorio laverssiera/LICEU_6.0_CONSTRUTORA_VIRTUAL, head e723d3f, workflow cc08-prf-replay.yml: passo 'PRF-0008 o boundary resolve resolvable_refs por tipo e produtor' success (11 passed)",
-      "commit": "e723d3f0e2bb6ba07452da92073dbb3624854f87",
-      "content_hash": "6d520bbc5c3a04b95ae2396430587af07c85c7f396b6facb23484321d9e451ae",
-      "paths": [
-        "cv-backend-core/app/services/payload_refs.py",
-        "cv-backend-core/tests/test_payload_refs.py"
-      ],
-      "reexecuted_at": "2026-12-21",
-      "repo": "LICEU_6.0_CONSTRUTORA_VIRTUAL"
-    }
-  },
-  {
     "id": "PRF-0620",
     "mechanism": {
       "attested_by": "GitHub Actions run 51134160250, job 157912472785, repositorio laverssiera/3C273-Analytics-Data-Science, head 3e237bb, workflow cc08-prf-replay.yml: passo 'PRF-0485 o fato do elo 2 carrega a escala lida na causa' success (5 passed, 35 deselected)",
@@ -1018,20 +1004,6 @@
     }
   },
   {
-    "id": "PRF-0661",
-    "mechanism": {
-      "attested_by": "GitHub Actions run 51819260390, job 160202117855, repositorio laverssiera/LICEU_6.0_CONSTRUTORA_VIRTUAL, head 3447fc6, workflow cc08-prf-replay.yml: passo 'PRF-0602 fato sem epoca, os quatro casos da fase 2' success (4 passed, 16 deselected)",
-      "commit": "3447fc62d5f8d0275a1e9026739d3f8028226f82",
-      "content_hash": "f7db420a06107207464f2784dbbd695acc05848540d427fb136561f2a4da2a08",
-      "paths": [
-        "cv-backend-core/app/services/boundary_conformance.py",
-        "cv-backend-core/tests/test_boundary_conformance.py"
-      ],
-      "reexecuted_at": "2026-12-25",
-      "repo": "LICEU_6.0_CONSTRUTORA_VIRTUAL"
-    }
-  },
-  {
     "id": "PRF-0662",
     "mechanism": {
       "attested_by": "recibo de LABORATORIO docs/evidence/2026-12-25-causa-da-recomendacao-laboratorio-token-ligado.json: rodada local, execucao NAO atestada por terceiro; artefatos gravados no liceu-genome com sha256",
@@ -1126,6 +1098,34 @@
       ],
       "reexecuted_at": "2026-12-26",
       "repo": "Archimedes-ImobTech-LICEU-6.0-"
+    }
+  },
+  {
+    "id": "PRF-0702",
+    "mechanism": {
+      "attested_by": "GitHub Actions run 52129612638, job 161193099537, repositorio laverssiera/LICEU_6.0_CONSTRUTORA_VIRTUAL, head ea76366, workflow cc08-prf-replay.yml: passo 'PRF-0008 o boundary resolve resolvable_refs por tipo e produtor' success (11 passed)",
+      "commit": "ea763660a3106ebfbfdd27c8e726a4a888adbcec",
+      "content_hash": "7408bc06bb8fc999cf0245184c3aebbeec48b0c5584bb03005f13c7c8d036e5c",
+      "paths": [
+        "cv-backend-core/app/services/payload_refs.py",
+        "cv-backend-core/tests/test_payload_refs.py"
+      ],
+      "reexecuted_at": "2026-12-27",
+      "repo": "LICEU_6.0_CONSTRUTORA_VIRTUAL"
+    }
+  },
+  {
+    "id": "PRF-0703",
+    "mechanism": {
+      "attested_by": "GitHub Actions run 52129612638, job 161193099537, repositorio laverssiera/LICEU_6.0_CONSTRUTORA_VIRTUAL, head ea76366, workflow cc08-prf-replay.yml: passo 'PRF-0602 fato sem epoca, os quatro casos da fase 2' success (4 passed, 16 deselected)",
+      "commit": "ea763660a3106ebfbfdd27c8e726a4a888adbcec",
+      "content_hash": "68e68b38ae7b6ab032d815ee5662e835a90794cdf77d7fe49c0a05f621bc04ad",
+      "paths": [
+        "cv-backend-core/app/services/boundary_conformance.py",
+        "cv-backend-core/tests/test_boundary_conformance.py"
+      ],
+      "reexecuted_at": "2026-12-27",
+      "repo": "LICEU_6.0_CONSTRUTORA_VIRTUAL"
     }
   }
 ]

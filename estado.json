@@ -4,15 +4,15 @@
   "protocolo": {
     "origem": "https://github.com/laverssiera/liceu-protocol",
     "tag_publicada": {
-      "ref": "v0.36.0",
-      "commit": "a6c7aae182750c85c679165afea9038a86ddb6f4",
-      "commit_data": "2026-12-25T13:24:23-03:00",
+      "ref": "v0.37.0",
+      "commit": "deddb60cb3687ceed897f6d03bca21caa299ba14",
+      "commit_data": "2026-12-27T11:57:56-03:00",
       "versao": {
         "constitution": "1.18.0",
-        "conformance_kit": "0.36.0",
-        "registry_checker": "1.17.0",
+        "conformance_kit": "0.37.0",
+        "registry_checker": "1.18.0",
         "federation_sdk": "0.8.0",
-        "package_date": "2026-12-25"
+        "package_date": "2026-12-27"
       },
       "event_registry_versao": "1.12.0",
       "particao": {
@@ -140,9 +140,9 @@
       ],
       "verificador": {
         "executado": true,
-        "registry_checker": "1.17.0",
-        "propriedades_sustentadas": 26,
-        "verificadas": 31,
+        "registry_checker": "1.18.0",
+        "propriedades_sustentadas": 27,
+        "verificadas": 32,
         "detectores_disparados": 5,
         "disparados_por_nivel": {
           "AVISO": 5
@@ -151,14 +151,14 @@
     },
     "main": {
       "ref": "main",
-      "commit": "a6c7aae182750c85c679165afea9038a86ddb6f4",
-      "commit_data": "2026-12-25T13:24:23-03:00",
+      "commit": "deddb60cb3687ceed897f6d03bca21caa299ba14",
+      "commit_data": "2026-12-27T11:57:56-03:00",
       "versao": {
         "constitution": "1.18.0",
-        "conformance_kit": "0.36.0",
-        "registry_checker": "1.17.0",
+        "conformance_kit": "0.37.0",
+        "registry_checker": "1.18.0",
         "federation_sdk": "0.8.0",
-        "package_date": "2026-12-25"
+        "package_date": "2026-12-27"
       },
       "event_registry_versao": "1.12.0",
       "particao": {
@@ -286,9 +286,9 @@
       ],
       "verificador": {
         "executado": true,
-        "registry_checker": "1.17.0",
-        "propriedades_sustentadas": 26,
-        "verificadas": 31,
+        "registry_checker": "1.18.0",
+        "propriedades_sustentadas": 27,
+        "verificadas": 32,
         "detectores_disparados": 5,
         "disparados_por_nivel": {
           "AVISO": 5
@@ -298,7 +298,7 @@
   },
   "provas": {
     "medido": true,
-    "sha256": "de6dfd6c4a7093d3737b9192680b9aa0ad8a165cbef038f96e3866cc1dcca859",
+    "sha256": "81c5356c6385a7440719750e9d5ae32fb8953feb81954547dd3cd9c0371e82f7",
     "registros": 84,
     "com_reexecuted_at": 39,
     "com_attested_by": 39
