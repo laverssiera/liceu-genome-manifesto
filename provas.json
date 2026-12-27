@@ -767,19 +767,6 @@
     }
   },
   {
-    "id": "PRF-0610",
-    "mechanism": {
-      "attested_by": "GitHub Actions run 50690748275, job 156417232863, repositorio laverssiera/liceu-protocol, head 2642a32, workflow cc08-prf-replay.yml: passo 'PRF-0407 o SDK abre a decisao no CORE e nomeia a recusa' success (51/51 casos corretos)",
-      "commit": "2642a32afe14d9c7e5017642cc05f1152474ab9e",
-      "content_hash": "f35d969ab9a6742b596fc1a9d20b349cb2eb72a66b728b0bebd10017c8d850eb",
-      "paths": [
-        "liceu_protocol/liceu_federation_sdk.py"
-      ],
-      "reexecuted_at": "2026-12-20",
-      "repo": "liceu-protocol"
-    }
-  },
-  {
     "id": "PRF-0611",
     "mechanism": {
       "attested_by": "GitHub Actions run 50862958682, job 157230847110, repositorio laverssiera/HUB-BACKOFICE-LICEU-6.0, head 86bcdd3, workflow cc08-prf-replay.yml: passo 'PRF-0392 o vocabulario do produtor nao e maior que o do contrato' success (1 passed)",
@@ -1126,6 +1113,19 @@
       ],
       "reexecuted_at": "2026-12-27",
       "repo": "LICEU_6.0_CONSTRUTORA_VIRTUAL"
+    }
+  },
+  {
+    "id": "PRF-0712",
+    "mechanism": {
+      "attested_by": "GitHub Actions run 52175118518, job 161339152942, repositorio laverssiera/liceu-protocol, head b451b46, workflow cc08-prf-replay.yml: passo 'PRF-0407 o SDK abre a decisao no CORE e nomeia a recusa' success (56/56 casos corretos)",
+      "commit": "b451b4626e25f1653528dd0525c4c7b8193ef3b8",
+      "content_hash": "fb1e925a993779bcc229468c451dbf26918a0d7f5ed9b120eaff5730285363f5",
+      "paths": [
+        "liceu_protocol/liceu_federation_sdk.py"
+      ],
+      "reexecuted_at": "2026-12-27",
+      "repo": "liceu-protocol"
     }
   }
 ]
