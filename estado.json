@@ -151,16 +151,16 @@
     },
     "main": {
       "ref": "main",
-      "commit": "deddb60cb3687ceed897f6d03bca21caa299ba14",
-      "commit_data": "2026-12-27T11:57:56-03:00",
+      "commit": "10b3fe343d37259cc97b5b2be2f62bc6f0653831",
+      "commit_data": "2026-12-27T15:05:55-03:00",
       "versao": {
         "constitution": "1.18.0",
-        "conformance_kit": "0.37.0",
+        "conformance_kit": "0.37.1",
         "registry_checker": "1.18.0",
         "federation_sdk": "0.8.0",
         "package_date": "2026-12-27"
       },
-      "event_registry_versao": "1.12.0",
+      "event_registry_versao": "1.13.0",
       "particao": {
         "posicoes": 5,
         "antecedentes": 2,
@@ -193,7 +193,7 @@
           "posicao_na_cadeia": 1,
           "precede_elo": null,
           "natureza": null,
-          "conformance_tests": 1
+          "conformance_tests": 2
         },
         {
           "event_type": "cefeida.evidence.published",
