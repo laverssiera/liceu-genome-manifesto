@@ -854,20 +854,6 @@
     }
   },
   {
-    "id": "PRF-0620",
-    "mechanism": {
-      "attested_by": "GitHub Actions run 51134160250, job 157912472785, repositorio laverssiera/3C273-Analytics-Data-Science, head 3e237bb, workflow cc08-prf-replay.yml: passo 'PRF-0485 o fato do elo 2 carrega a escala lida na causa' success (5 passed, 35 deselected)",
-      "commit": "3e237bb88dedd711c0a7a348dbfbb0571a1919fa",
-      "content_hash": "30d619ba652f53a3934c242e7257261e330717ebe26bc146e7561d154fdbbdfa",
-      "paths": [
-        "cefeida/backend/federation/evidence_publisher.py",
-        "cefeida/backend/tests/test_evidence_publisher.py"
-      ],
-      "reexecuted_at": "2026-12-22",
-      "repo": "3C273-Analytics-Data-Science"
-    }
-  },
-  {
     "id": "PRF-0630",
     "mechanism": {
       "attested_by": "GitHub Actions run 51219301038, job 158205077514, repositorio laverssiera/3C273-Analytics-Data-Science, head 4646786, workflow cc08-prf-replay.yml: passo 'PRF-0391 o cefeida recusa o que o contrato proibe' success (1 passed, 3 deselected)",
@@ -1126,6 +1112,20 @@
       ],
       "reexecuted_at": "2026-12-28",
       "repo": "LICEU_6.0_CONSTRUTORA_VIRTUAL"
+    }
+  },
+  {
+    "id": "PRF-0716",
+    "mechanism": {
+      "attested_by": "GitHub Actions run 52305071962, job 161761269647, repositorio laverssiera/3C273-Analytics-Data-Science, head 1557f41, workflow cc08-prf-replay.yml: passo 'PRF-0485 o fato do elo 2 carrega a escala lida na causa' success (5 passed, 38 deselected)",
+      "commit": "1557f416e057676db3a9ed93ce43b8742d9c541e",
+      "content_hash": "2b6308c405caaf7a7b88a3b616dcaad33dd7eef0562ab7269f1bdec4effb4028",
+      "paths": [
+        "cefeida/backend/federation/evidence_publisher.py",
+        "cefeida/backend/tests/test_evidence_publisher.py"
+      ],
+      "reexecuted_at": "2026-12-28",
+      "repo": "3C273-Analytics-Data-Science"
     }
   }
 ]
