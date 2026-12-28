@@ -1102,20 +1102,6 @@
     }
   },
   {
-    "id": "PRF-0703",
-    "mechanism": {
-      "attested_by": "GitHub Actions run 52129612638, job 161193099537, repositorio laverssiera/LICEU_6.0_CONSTRUTORA_VIRTUAL, head ea76366, workflow cc08-prf-replay.yml: passo 'PRF-0602 fato sem epoca, os quatro casos da fase 2' success (4 passed, 16 deselected)",
-      "commit": "ea763660a3106ebfbfdd27c8e726a4a888adbcec",
-      "content_hash": "68e68b38ae7b6ab032d815ee5662e835a90794cdf77d7fe49c0a05f621bc04ad",
-      "paths": [
-        "cv-backend-core/app/services/boundary_conformance.py",
-        "cv-backend-core/tests/test_boundary_conformance.py"
-      ],
-      "reexecuted_at": "2026-12-27",
-      "repo": "LICEU_6.0_CONSTRUTORA_VIRTUAL"
-    }
-  },
-  {
     "id": "PRF-0712",
     "mechanism": {
       "attested_by": "GitHub Actions run 52175118518, job 161339152942, repositorio laverssiera/liceu-protocol, head b451b46, workflow cc08-prf-replay.yml: passo 'PRF-0407 o SDK abre a decisao no CORE e nomeia a recusa' success (56/56 casos corretos)",
@@ -1126,6 +1112,20 @@
       ],
       "reexecuted_at": "2026-12-27",
       "repo": "liceu-protocol"
+    }
+  },
+  {
+    "id": "PRF-0713",
+    "mechanism": {
+      "attested_by": "GitHub Actions run 52183876307, job 161367479793, repositorio laverssiera/LICEU_6.0_CONSTRUTORA_VIRTUAL, head 0021b88, workflow cc08-prf-replay.yml: passo 'PRF-0602 fato sem epoca, os quatro casos da fase 2' success (4 passed, 16 deselected)",
+      "commit": "0021b8806d1b5c0b840c436d3ec0f50ccd8ed62e",
+      "content_hash": "3e612e7d2591529b0e919acb4c8feea748d30af492ad4254464e5ca7ecbaed67",
+      "paths": [
+        "cv-backend-core/app/services/boundary_conformance.py",
+        "cv-backend-core/tests/test_boundary_conformance.py"
+      ],
+      "reexecuted_at": "2026-12-27",
+      "repo": "LICEU_6.0_CONSTRUTORA_VIRTUAL"
     }
   }
 ]

@@ -151,13 +151,13 @@
     },
     "main": {
       "ref": "main",
-      "commit": "e0675608bcbbc4b19cd1f181c0a1577fa8481d96",
-      "commit_data": "2026-12-27T15:50:59-03:00",
+      "commit": "f1da3c033174a90a1fcf28fd9c7f85bdb291e3bf",
+      "commit_data": "2026-12-27T19:50:35-03:00",
       "versao": {
         "constitution": "1.18.0",
-        "conformance_kit": "0.37.2",
+        "conformance_kit": "0.38.0",
         "registry_checker": "1.18.0",
-        "federation_sdk": "0.8.0",
+        "federation_sdk": "0.9.0",
         "package_date": "2026-12-27"
       },
       "event_registry_versao": "1.14.0",
@@ -298,7 +298,7 @@
   },
   "provas": {
     "medido": true,
-    "sha256": "15e32a5b0581539182dea7c3fb7bc32cabc37d928ec0a6e0ebb7d342d0be70c8",
+    "sha256": "349db1643a8bdc053382ff29621a9f68c84c485c4582942425ca6f69b40348d6",
     "registros": 84,
     "com_reexecuted_at": 39,
     "com_attested_by": 39
