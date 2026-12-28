@@ -1115,11 +1115,11 @@
     }
   },
   {
-    "id": "PRF-0713",
+    "id": "PRF-0714",
     "mechanism": {
-      "attested_by": "GitHub Actions run 52183876307, job 161367479793, repositorio laverssiera/LICEU_6.0_CONSTRUTORA_VIRTUAL, head 0021b88, workflow cc08-prf-replay.yml: passo 'PRF-0602 fato sem epoca, os quatro casos da fase 2' success (4 passed, 16 deselected)",
-      "commit": "0021b8806d1b5c0b840c436d3ec0f50ccd8ed62e",
-      "content_hash": "3e612e7d2591529b0e919acb4c8feea748d30af492ad4254464e5ca7ecbaed67",
+      "attested_by": "GitHub Actions run 52201270575, job 161423377615, repositorio laverssiera/LICEU_6.0_CONSTRUTORA_VIRTUAL, head c13e67e, workflow cc08-prf-replay.yml: passo 'PRF-0602 fato sem epoca, os quatro casos da fase 2' success (4 passed, 16 deselected)",
+      "commit": "c13e67ef259a7e96d956c0e1bc5070a182914fc2",
+      "content_hash": "af4a28be56dfcbfa45539344e55d3d1f73c0c6cbdb64975a244bfe5171f7b3c6",
       "paths": [
         "cv-backend-core/app/services/boundary_conformance.py",
         "cv-backend-core/tests/test_boundary_conformance.py"
