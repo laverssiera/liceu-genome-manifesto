@@ -298,10 +298,10 @@
   },
   "provas": {
     "medido": true,
-    "sha256": "91a95fbd1b3591f902846680c6c4b223af8b4868a64ff8f1a28af6cc98eb39b0",
+    "sha256": "904bd1a033827c3d3a733b00b242aec1032c1834c99f211b9f79c6f85ced0752",
     "registros": 84,
-    "com_reexecuted_at": 39,
-    "com_attested_by": 39
+    "com_reexecuted_at": 41,
+    "com_attested_by": 41
   },
   "autoridade": {
     "epoca_vigente": null,

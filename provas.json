@@ -504,30 +504,6 @@
     }
   },
   {
-    "id": "PRF-0410",
-    "mechanism": {
-      "commit": "a0012f3",
-      "content_hash": "169d2cfc47c90f056185f92de368c1ae1c3516a89ff8f0ac233476aa6af2cb46",
-      "paths": [
-        "backend/app/federation/authorization_publisher.py",
-        "tests/test_authorization_publisher.py"
-      ],
-      "repo": "ANCHOR.OS-LICEU6.0"
-    }
-  },
-  {
-    "id": "PRF-0411",
-    "mechanism": {
-      "commit": "a0012f3",
-      "content_hash": "169d2cfc47c90f056185f92de368c1ae1c3516a89ff8f0ac233476aa6af2cb46",
-      "paths": [
-        "backend/app/federation/authorization_publisher.py",
-        "tests/test_authorization_publisher.py"
-      ],
-      "repo": "ANCHOR.OS-LICEU6.0"
-    }
-  },
-  {
     "id": "PRF-0480",
     "mechanism": {
       "commit": "861dfb0",
@@ -1126,6 +1102,34 @@
       ],
       "reexecuted_at": "2026-12-28",
       "repo": "Archimedes-ImobTech-LICEU-6.0-"
+    }
+  },
+  {
+    "id": "PRF-0720",
+    "mechanism": {
+      "attested_by": "GitHub Actions run 52339925063, job 161880352374, repositorio laverssiera/ANCHOR.OS-LICEU6.0, head 8e0a594, workflow prf-replay.yml: passo 'PRF-0410 referencia juridica so entra se resolve, e nao vira cobertura' success (1 passed, 24 deselected)",
+      "commit": "8e0a59422a73946b4170dd8d8a6a89d0a3668fc8",
+      "content_hash": "daeeb79255a2650df6db5a0dd41b2dcfefc8b43ccc59d8c9e077aec3a779126e",
+      "paths": [
+        "backend/app/federation/authorization_publisher.py",
+        "tests/test_authorization_publisher.py"
+      ],
+      "reexecuted_at": "2026-12-28",
+      "repo": "ANCHOR.OS-LICEU6.0"
+    }
+  },
+  {
+    "id": "PRF-0721",
+    "mechanism": {
+      "attested_by": "GitHub Actions run 52339925063, job 161880352374, repositorio laverssiera/ANCHOR.OS-LICEU6.0, head 8e0a594, workflow prf-replay.yml: passo 'PRF-0411 os cinco casos da epoca da decisao' success (5 passed, 20 deselected)",
+      "commit": "8e0a59422a73946b4170dd8d8a6a89d0a3668fc8",
+      "content_hash": "daeeb79255a2650df6db5a0dd41b2dcfefc8b43ccc59d8c9e077aec3a779126e",
+      "paths": [
+        "backend/app/federation/authorization_publisher.py",
+        "tests/test_authorization_publisher.py"
+      ],
+      "reexecuted_at": "2026-12-28",
+      "repo": "ANCHOR.OS-LICEU6.0"
     }
   }
 ]
