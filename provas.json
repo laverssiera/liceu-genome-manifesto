@@ -810,50 +810,6 @@
     }
   },
   {
-    "id": "PRF-0614",
-    "mechanism": {
-      "attested_by": "GitHub Actions run 50949113972, job 157283812407, repositorio laverssiera/Archimedes-ImobTech-LICEU-6.0-, head 1f89e4c, workflow cc08-prf-replay.yml: passo 'PRF-0482 a evidencia amarra a versao promovida' success (1 passed, 42 deselected)",
-      "commit": "1f89e4cd9215e15e519ed7fd3eb3c65338e60739",
-      "content_hash": "7a7399e154e54def6b4a93a023b5dfb34343bdad81e0ebb965950da78284ffa9",
-      "paths": [
-        "runtime/planning_state_call_site.py",
-        "tests/test_planning_state_call_site.py"
-      ],
-      "reexecuted_at": "2026-12-21",
-      "repo": "Archimedes-ImobTech-LICEU-6.0-"
-    }
-  },
-  {
-    "id": "PRF-0615",
-    "mechanism": {
-      "attested_by": "GitHub Actions run 50949113972, job 157283812407, repositorio laverssiera/Archimedes-ImobTech-LICEU-6.0-, head 1f89e4c, workflow cc08-prf-replay.yml: passo 'PRF-0483 repetir o ato sob outra epoca so com afirmacao gravada' success (9 passed, 34 deselected)",
-      "commit": "1f89e4cd9215e15e519ed7fd3eb3c65338e60739",
-      "content_hash": "80f984a56620e29c50d491a5f26b48c43e6f0e7b0bebd801d6b1b49cea087896",
-      "paths": [
-        "runtime/planning_state_call_site.py",
-        "runtime/authority_kernel.py",
-        "tests/test_planning_state_call_site.py"
-      ],
-      "reexecuted_at": "2026-12-21",
-      "repo": "Archimedes-ImobTech-LICEU-6.0-"
-    }
-  },
-  {
-    "id": "PRF-0616",
-    "mechanism": {
-      "attested_by": "GitHub Actions run 50949113972, job 157283812407, repositorio laverssiera/Archimedes-ImobTech-LICEU-6.0-, head 1f89e4c, workflow cc08-prf-replay.yml: passo 'PRF-0484 os tres casos de escala do elo 1' success (3 passed, 40 deselected)",
-      "commit": "1f89e4cd9215e15e519ed7fd3eb3c65338e60739",
-      "content_hash": "e8056cac19ad6708fffee7191c3cf93138bbb301f717901d1e32fe9ae02b5da3",
-      "paths": [
-        "runtime/planning_state_call_site.py",
-        "tests/test_planning_state_call_site.py",
-        "tests/test_planning_state_publish.py"
-      ],
-      "reexecuted_at": "2026-12-21",
-      "repo": "Archimedes-ImobTech-LICEU-6.0-"
-    }
-  },
-  {
     "id": "PRF-0630",
     "mechanism": {
       "attested_by": "GitHub Actions run 51219301038, job 158205077514, repositorio laverssiera/3C273-Analytics-Data-Science, head 4646786, workflow cc08-prf-replay.yml: passo 'PRF-0391 o cefeida recusa o que o contrato proibe' success (1 passed, 3 deselected)",
@@ -1126,6 +1082,50 @@
       ],
       "reexecuted_at": "2026-12-28",
       "repo": "3C273-Analytics-Data-Science"
+    }
+  },
+  {
+    "id": "PRF-0717",
+    "mechanism": {
+      "attested_by": "GitHub Actions run 52320520246, job 161813815107, repositorio laverssiera/Archimedes-ImobTech-LICEU-6.0-, head e912095, workflow cc08-prf-replay.yml: passo 'PRF-0482 a evidencia amarra a versao promovida' success (1 passed, 42 deselected)",
+      "commit": "e9120957fb0c4e62d4c0e468cb6ff2011d371bfb",
+      "content_hash": "e67ea356a276590d62c2c0a08033ec1086dcb809905b7e0e6a2a3aaf5755e797",
+      "paths": [
+        "runtime/planning_state_call_site.py",
+        "tests/test_planning_state_call_site.py"
+      ],
+      "reexecuted_at": "2026-12-28",
+      "repo": "Archimedes-ImobTech-LICEU-6.0-"
+    }
+  },
+  {
+    "id": "PRF-0718",
+    "mechanism": {
+      "attested_by": "GitHub Actions run 52320520246, job 161813815107, repositorio laverssiera/Archimedes-ImobTech-LICEU-6.0-, head e912095, workflow cc08-prf-replay.yml: passo 'PRF-0483 repetir o ato sob outra epoca so com afirmacao gravada' success (9 passed, 34 deselected)",
+      "commit": "e9120957fb0c4e62d4c0e468cb6ff2011d371bfb",
+      "content_hash": "567f7b06e96077fff589e5ddb2c5304a0ddde3e2fc58f41a81a58c1cf7c144ff",
+      "paths": [
+        "runtime/planning_state_call_site.py",
+        "runtime/authority_kernel.py",
+        "tests/test_planning_state_call_site.py"
+      ],
+      "reexecuted_at": "2026-12-28",
+      "repo": "Archimedes-ImobTech-LICEU-6.0-"
+    }
+  },
+  {
+    "id": "PRF-0719",
+    "mechanism": {
+      "attested_by": "GitHub Actions run 52320520246, job 161813815107, repositorio laverssiera/Archimedes-ImobTech-LICEU-6.0-, head e912095, workflow cc08-prf-replay.yml: passo 'PRF-0484 os tres casos de escala do elo 1' success (3 passed, 40 deselected)",
+      "commit": "e9120957fb0c4e62d4c0e468cb6ff2011d371bfb",
+      "content_hash": "f1234f1026acf2cd6c14ddc5d1f5755f2cce6e8af80d0bbc7cae6edf19e6a1c9",
+      "paths": [
+        "runtime/planning_state_call_site.py",
+        "tests/test_planning_state_call_site.py",
+        "tests/test_planning_state_publish.py"
+      ],
+      "reexecuted_at": "2026-12-28",
+      "repo": "Archimedes-ImobTech-LICEU-6.0-"
     }
   }
 ]
