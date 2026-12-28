@@ -4,17 +4,17 @@
   "protocolo": {
     "origem": "https://github.com/laverssiera/liceu-protocol",
     "tag_publicada": {
-      "ref": "v0.37.0",
-      "commit": "deddb60cb3687ceed897f6d03bca21caa299ba14",
-      "commit_data": "2026-12-27T11:57:56-03:00",
+      "ref": "v0.38.0",
+      "commit": "f1da3c033174a90a1fcf28fd9c7f85bdb291e3bf",
+      "commit_data": "2026-12-27T19:50:35-03:00",
       "versao": {
         "constitution": "1.18.0",
-        "conformance_kit": "0.37.0",
+        "conformance_kit": "0.38.0",
         "registry_checker": "1.18.0",
-        "federation_sdk": "0.8.0",
+        "federation_sdk": "0.9.0",
         "package_date": "2026-12-27"
       },
-      "event_registry_versao": "1.12.0",
+      "event_registry_versao": "1.14.0",
       "particao": {
         "posicoes": 5,
         "antecedentes": 2,
@@ -47,7 +47,7 @@
           "posicao_na_cadeia": 1,
           "precede_elo": null,
           "natureza": null,
-          "conformance_tests": 1
+          "conformance_tests": 2
         },
         {
           "event_type": "cefeida.evidence.published",
@@ -55,7 +55,7 @@
           "posicao_na_cadeia": 2,
           "precede_elo": null,
           "natureza": null,
-          "conformance_tests": 0
+          "conformance_tests": 1
         },
         {
           "event_type": "john.recommendation.generated",
