@@ -1131,5 +1131,24 @@
       "reexecuted_at": "2026-12-28",
       "repo": "3C273-Analytics-Data-Science"
     }
+  },
+  {
+    "id": "PRF-0725",
+    "mechanism": {
+      "attested_by": "GitHub Actions do CORE, run 52556181569, job 162611804437, tentativa 1, head e76d822: passo 'Rodada' success",
+      "commit": "a47ddc412ee830bed1f986bf736d6b3319451a20",
+      "content_hash": "9bbd64c81608e7678e642f74dc9b030702c1983334c5542f3cf8194f07ddb4ec",
+      "paths": [
+        "infra/authority/diario_testemunha.py",
+        "infra/authority/sonda_identidade.py",
+        "infra/authority/sonda_testemunha.py",
+        "infra/authority/testemunha.py",
+        "infra/laboratorio/compose.yml",
+        "infra/laboratorio/lab.sh",
+        "infra/laboratorio/prova_e_testemunha.py"
+      ],
+      "reexecuted_at": "2026-12-29",
+      "repo": "LICEU_6.0_CONSTRUTORA_VIRTUAL"
+    }
   }
 ]
