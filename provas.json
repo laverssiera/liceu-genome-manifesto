@@ -895,20 +895,6 @@
     }
   },
   {
-    "id": "PRF-0660",
-    "mechanism": {
-      "attested_by": "GitHub Actions run 51795825617, job 160127504163, repositorio laverssiera/John-Brasileiro-, head 27ece53, workflow cc08-prf-replay.yml: passo 'PRF-0486 o fato do elo 3 carrega a escala lida na causa' success (3 passed, 26 deselected)",
-      "commit": "27ece53b4f33906aaddc5e049da0e5276aa7a2ff",
-      "content_hash": "095ffd8e5330e5595763701e7a852de6e81fdb74d80497728234284bfc0b2013",
-      "paths": [
-        "backend/federation/recommendation_publisher.py",
-        "backend/tests/test_recommendation_publisher.py"
-      ],
-      "reexecuted_at": "2026-12-25",
-      "repo": "John-Brasileiro-"
-    }
-  },
-  {
     "id": "PRF-0662",
     "mechanism": {
       "attested_by": "recibo de LABORATORIO docs/evidence/2026-12-25-causa-da-recomendacao-laboratorio-token-ligado.json: rodada local, execucao NAO atestada por terceiro; artefatos gravados no liceu-genome com sha256",
@@ -1130,6 +1116,20 @@
       ],
       "reexecuted_at": "2026-12-28",
       "repo": "ANCHOR.OS-LICEU6.0"
+    }
+  },
+  {
+    "id": "PRF-0722",
+    "mechanism": {
+      "attested_by": "GitHub Actions run 52361523638, job 161954426231, repositorio laverssiera/John-Brasileiro-, head 4a3ff0a, workflow cc08-prf-replay.yml: passo 'PRF-0486 o fato do elo 3 carrega a escala lida na causa' success (3 passed, 26 deselected)",
+      "commit": "4a3ff0a82d74e1135015495ba747df8b3b30375a",
+      "content_hash": "6cd98b46da1958de580c5cdd6b78d07898daed5a33e7d04fd90394493a72ca7a",
+      "paths": [
+        "backend/federation/recommendation_publisher.py",
+        "backend/tests/test_recommendation_publisher.py"
+      ],
+      "reexecuted_at": "2026-12-28",
+      "repo": "John-Brasileiro-"
     }
   }
 ]
