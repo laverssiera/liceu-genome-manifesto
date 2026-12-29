@@ -786,20 +786,6 @@
     }
   },
   {
-    "id": "PRF-0630",
-    "mechanism": {
-      "attested_by": "GitHub Actions run 51219301038, job 158205077514, repositorio laverssiera/3C273-Analytics-Data-Science, head 4646786, workflow cc08-prf-replay.yml: passo 'PRF-0391 o cefeida recusa o que o contrato proibe' success (1 passed, 3 deselected)",
-      "commit": "464678638fd1cc020e1ea93445cbfd1c48f02829",
-      "content_hash": "7e25d5d8af06bf3bc8e8a551c76a1550ef72ff2afd959ec8cbeb0cacb2f93840",
-      "paths": [
-        "cefeida/backend/federation/evidence_publisher.py",
-        "cefeida/backend/tests/test_contract_reality_check.py"
-      ],
-      "reexecuted_at": "2026-12-22",
-      "repo": "3C273-Analytics-Data-Science"
-    }
-  },
-  {
     "id": "PRF-0649",
     "mechanism": {
       "attested_by": "GitHub Actions run 51703016832, job 159828706937, repositorio laverssiera/LICEU_6.0_CONSTRUTORA_VIRTUAL, head ada4a10, workflow cc72-prf-replay.yml: step 'PRF-0429 testemunha nao declara o que viu' success (6 passed, 1 warning in 1.93s)",
@@ -1033,20 +1019,6 @@
     }
   },
   {
-    "id": "PRF-0716",
-    "mechanism": {
-      "attested_by": "GitHub Actions run 52305071962, job 161761269647, repositorio laverssiera/3C273-Analytics-Data-Science, head 1557f41, workflow cc08-prf-replay.yml: passo 'PRF-0485 o fato do elo 2 carrega a escala lida na causa' success (5 passed, 38 deselected)",
-      "commit": "1557f416e057676db3a9ed93ce43b8742d9c541e",
-      "content_hash": "2b6308c405caaf7a7b88a3b616dcaad33dd7eef0562ab7269f1bdec4effb4028",
-      "paths": [
-        "cefeida/backend/federation/evidence_publisher.py",
-        "cefeida/backend/tests/test_evidence_publisher.py"
-      ],
-      "reexecuted_at": "2026-12-28",
-      "repo": "3C273-Analytics-Data-Science"
-    }
-  },
-  {
     "id": "PRF-0717",
     "mechanism": {
       "attested_by": "GitHub Actions run 52320520246, job 161813815107, repositorio laverssiera/Archimedes-ImobTech-LICEU-6.0-, head e912095, workflow cc08-prf-replay.yml: passo 'PRF-0482 a evidencia amarra a versao promovida' success (1 passed, 42 deselected)",
@@ -1130,6 +1102,34 @@
       ],
       "reexecuted_at": "2026-12-28",
       "repo": "John-Brasileiro-"
+    }
+  },
+  {
+    "id": "PRF-0723",
+    "mechanism": {
+      "attested_by": "GitHub Actions run 52415655111, job 162138415696, repositorio laverssiera/3C273-Analytics-Data-Science, head 4135630, workflow cc08-prf-replay.yml: passo 'PRF-0485 o fato do elo 2 carrega a escala lida na causa' success (5 passed, 43 deselected)",
+      "commit": "41356306ed8826e51c5db2bbb5774a59aeaa089a",
+      "content_hash": "d82fbe7a57ca8f38a1d0f2a35222e3aca07064ccb8e0ba11371823ddde460953",
+      "paths": [
+        "cefeida/backend/federation/evidence_publisher.py",
+        "cefeida/backend/tests/test_evidence_publisher.py"
+      ],
+      "reexecuted_at": "2026-12-28",
+      "repo": "3C273-Analytics-Data-Science"
+    }
+  },
+  {
+    "id": "PRF-0724",
+    "mechanism": {
+      "attested_by": "GitHub Actions run 52415655111, job 162138415696, repositorio laverssiera/3C273-Analytics-Data-Science, head 4135630, workflow cc08-prf-replay.yml: passo 'PRF-0391 o cefeida recusa o que o contrato proibe' success (1 passed, 3 deselected)",
+      "commit": "41356306ed8826e51c5db2bbb5774a59aeaa089a",
+      "content_hash": "4d3036fdf6b6508e35acb6aebb38c928454f302852d0e70ef74ea0cc7f2901c2",
+      "paths": [
+        "cefeida/backend/federation/evidence_publisher.py",
+        "cefeida/backend/tests/test_contract_reality_check.py"
+      ],
+      "reexecuted_at": "2026-12-28",
+      "repo": "3C273-Analytics-Data-Science"
     }
   }
 ]
