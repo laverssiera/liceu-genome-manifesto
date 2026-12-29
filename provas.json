@@ -504,19 +504,6 @@
     }
   },
   {
-    "id": "PRF-0480",
-    "mechanism": {
-      "commit": "861dfb0",
-      "content_hash": "bae3059a35503892e183a73fb956f949b87a7d2d1d3c52cdc7e4d83c0659379a",
-      "paths": [
-        "cv-backend-core/app/services/mae_que_atende.py",
-        "cv-backend-core/app/services/decisao_aberta.py",
-        "cv-backend-core/tests/test_mae_que_atende.py"
-      ],
-      "repo": "LICEU_6.0_CONSTRUTORA_VIRTUAL"
-    }
-  },
-  {
     "id": "PRF-0528",
     "mechanism": {
       "attested_by": "GitHub Actions run 46706828738, job 142855157584, repositorio laverssiera/JURIDICO-TECH, head b7dc7d7: passo 'PRF-0282 0283 o caso real segue indeterminado com as faltas nomeadas' success (1 passed in 0.09s)",
@@ -697,38 +684,6 @@
     }
   },
   {
-    "id": "PRF-0597",
-    "mechanism": {
-      "attested_by": "recibo de LABORATORIO docs/evidence/2026-12-13-renovacao-laboratorio.json: rodada local, execucao NAO atestada por terceiro; artefatos gravados no liceu-genome com sha256",
-      "commit": "216fae5dbe00f46157582ed43c7e84b4ceac0d8f",
-      "content_hash": "0449ceecbfc26c7a71fe8d1237ca1ef60b71603314ca76280a7dd779d0529e08",
-      "paths": [
-        "cv-backend-core/app/services/decisao_aberta.py",
-        "cv-backend-core/app/models/decisao_aberta.py",
-        "cv-backend-core/tests/test_emissao_da_decisao.py",
-        "infra/laboratorio/prova_k06_a_forja.py",
-        "cv-backend-core/app/services/mae_que_atende.py"
-      ],
-      "reexecuted_at": "2026-12-13",
-      "repo": "LICEU_6.0_CONSTRUTORA_VIRTUAL"
-    }
-  },
-  {
-    "id": "PRF-0599",
-    "mechanism": {
-      "attested_by": "recibo de LABORATORIO docs/evidence/2026-12-13-renovacao-laboratorio.json: rodada local, execucao NAO atestada por terceiro; artefatos gravados no liceu-genome com sha256",
-      "commit": "216fae5dbe00f46157582ed43c7e84b4ceac0d8f",
-      "content_hash": "24342a2827d18b2a81cfb5e54e41d4566bb4739a9b106699f06f2b7ed9771763",
-      "paths": [
-        "infra/laboratorio/prova_unk0024.py",
-        "cv-backend-core/app/services/decisao_aberta.py",
-        "cv-backend-core/app/services/mae_que_atende.py"
-      ],
-      "reexecuted_at": "2026-12-13",
-      "repo": "LICEU_6.0_CONSTRUTORA_VIRTUAL"
-    }
-  },
-  {
     "id": "PRF-0600",
     "mechanism": {
       "attested_by": "recibo de LABORATORIO docs/evidence/2026-12-13-renovacao-laboratorio.json: rodada local, execucao NAO atestada por terceiro; artefatos gravados no liceu-genome com sha256",
@@ -877,21 +832,6 @@
         "infra/laboratorio/prova_f_a_linha_sobrevive.py"
       ],
       "reexecuted_at": "2026-12-24",
-      "repo": "LICEU_6.0_CONSTRUTORA_VIRTUAL"
-    }
-  },
-  {
-    "id": "PRF-0662",
-    "mechanism": {
-      "attested_by": "recibo de LABORATORIO docs/evidence/2026-12-25-causa-da-recomendacao-laboratorio-token-ligado.json: rodada local, execucao NAO atestada por terceiro; artefatos gravados no liceu-genome com sha256",
-      "commit": "3447fc62d5f8d0275a1e9026739d3f8028226f82",
-      "content_hash": "69e27489775c9f0106cdc28872113a0c40b3e9ea927ed972623e7739bab4383a",
-      "paths": [
-        "cv-backend-core/app/services/decisao_aberta.py",
-        "infra/laboratorio/prova_censo_linha_de_base.py",
-        "cv-backend-core/app/services/mae_que_atende.py"
-      ],
-      "reexecuted_at": "2026-12-25",
       "repo": "LICEU_6.0_CONSTRUTORA_VIRTUAL"
     }
   },
@@ -1146,6 +1086,122 @@
         "infra/laboratorio/compose.yml",
         "infra/laboratorio/lab.sh",
         "infra/laboratorio/prova_e_testemunha.py"
+      ],
+      "reexecuted_at": "2026-12-29",
+      "repo": "LICEU_6.0_CONSTRUTORA_VIRTUAL"
+    }
+  },
+  {
+    "id": "PRF-0726",
+    "mechanism": {
+      "attested_by": "GitHub Actions run 52576821464, job 162683085238, repositorio laverssiera/LICEU_6.0_CONSTRUTORA_VIRTUAL, head 07baa64, workflow credencial-prf-replay.yml: 'PRF-0480 a Mae que atende confere o proprio papel' success (10 passed)",
+      "commit": "07baa6446642207743d9e61dc4d40015b48b9d36",
+      "content_hash": "6a542f3e6dcbb214d5362f0b667db2731cd7b093708d8a8210ce8bf772e768b8",
+      "paths": [
+        "cv-backend-core/app/services/mae_que_atende.py",
+        "cv-backend-core/app/services/decisao_aberta.py",
+        "cv-backend-core/app/services/credencial_do_produtor.py",
+        "cv-backend-core/tests/test_mae_que_atende.py"
+      ],
+      "reexecuted_at": "2026-12-29",
+      "repo": "LICEU_6.0_CONSTRUTORA_VIRTUAL"
+    }
+  },
+  {
+    "id": "PRF-0727",
+    "mechanism": {
+      "attested_by": "GitHub Actions run 52576821464, job 162683085934, repositorio laverssiera/LICEU_6.0_CONSTRUTORA_VIRTUAL, head 07baa64, workflow credencial-prf-replay.yml: 'PRF-0597 a forja e recusada, token exigido' e 'PRF-0597 a forja com token nao exigido, so o passo 3 cai' success (9 de 9; 8 de 9, so o passo 3 cai)",
+      "commit": "07baa6446642207743d9e61dc4d40015b48b9d36",
+      "content_hash": "fdcb7cd1c26613ec2916f46e9325b6ee9d8105024a519914c0694a2961172d91",
+      "paths": [
+        "cv-backend-core/app/services/decisao_aberta.py",
+        "cv-backend-core/app/models/decisao_aberta.py",
+        "cv-backend-core/tests/test_emissao_da_decisao.py",
+        "infra/laboratorio/prova_k06_a_forja.py",
+        "cv-backend-core/app/services/mae_que_atende.py",
+        "cv-backend-core/app/services/credencial_do_produtor.py"
+      ],
+      "reexecuted_at": "2026-12-29",
+      "repo": "LICEU_6.0_CONSTRUTORA_VIRTUAL"
+    }
+  },
+  {
+    "id": "PRF-0728",
+    "mechanism": {
+      "attested_by": "GitHub Actions run 52576821464, job 162683085934, repositorio laverssiera/LICEU_6.0_CONSTRUTORA_VIRTUAL, head 07baa64, workflow credencial-prf-replay.yml: 'PRF-0599 so a Mae ACTIVE emite token e aceita o fato' success (unk0024: PASSA)",
+      "commit": "07baa6446642207743d9e61dc4d40015b48b9d36",
+      "content_hash": "2f1fe6417c2edd6d6a42ccc1527b51b06b8521543d580489a7d27d0e603975db",
+      "paths": [
+        "infra/laboratorio/prova_unk0024.py",
+        "cv-backend-core/app/services/decisao_aberta.py",
+        "cv-backend-core/app/services/mae_que_atende.py",
+        "cv-backend-core/app/services/credencial_do_produtor.py"
+      ],
+      "reexecuted_at": "2026-12-29",
+      "repo": "LICEU_6.0_CONSTRUTORA_VIRTUAL"
+    }
+  },
+  {
+    "id": "PRF-0729",
+    "mechanism": {
+      "attested_by": "GitHub Actions run 52576821464, job 162683085934, repositorio laverssiera/LICEU_6.0_CONSTRUTORA_VIRTUAL, head 07baa64, workflow credencial-prf-replay.yml: 'PRF-0597 a forja e recusada, token exigido' e 'PRF-0597 a forja com token nao exigido, so o passo 3 cai' success",
+      "commit": "07baa6446642207743d9e61dc4d40015b48b9d36",
+      "content_hash": "fdcb7cd1c26613ec2916f46e9325b6ee9d8105024a519914c0694a2961172d91",
+      "paths": [
+        "cv-backend-core/app/services/decisao_aberta.py",
+        "cv-backend-core/app/models/decisao_aberta.py",
+        "cv-backend-core/tests/test_emissao_da_decisao.py",
+        "infra/laboratorio/prova_k06_a_forja.py",
+        "cv-backend-core/app/services/mae_que_atende.py",
+        "cv-backend-core/app/services/credencial_do_produtor.py"
+      ],
+      "reexecuted_at": "2026-12-29",
+      "repo": "LICEU_6.0_CONSTRUTORA_VIRTUAL"
+    }
+  },
+  {
+    "id": "PRF-0730",
+    "mechanism": {
+      "attested_by": "GitHub Actions run 52576821464, job 162683085934, repositorio laverssiera/LICEU_6.0_CONSTRUTORA_VIRTUAL, head 07baa64, workflow credencial-prf-replay.yml: 'PRF-0599 so a Mae ACTIVE emite token e aceita o fato' success",
+      "commit": "07baa6446642207743d9e61dc4d40015b48b9d36",
+      "content_hash": "2f1fe6417c2edd6d6a42ccc1527b51b06b8521543d580489a7d27d0e603975db",
+      "paths": [
+        "infra/laboratorio/prova_unk0024.py",
+        "cv-backend-core/app/services/decisao_aberta.py",
+        "cv-backend-core/app/services/mae_que_atende.py",
+        "cv-backend-core/app/services/credencial_do_produtor.py"
+      ],
+      "reexecuted_at": "2026-12-29",
+      "repo": "LICEU_6.0_CONSTRUTORA_VIRTUAL"
+    }
+  },
+  {
+    "id": "PRF-0731",
+    "mechanism": {
+      "attested_by": "GitHub Actions run 52578062239, job 162687413847, repositorio laverssiera/LICEU_6.0_CONSTRUTORA_VIRTUAL, head 07baa64, workflow credencial-prf-replay.yml: passo 'PRF-0662 os cinco produtores chegam com token' success (com token 6, sem token 0)",
+      "commit": "07baa6446642207743d9e61dc4d40015b48b9d36",
+      "content_hash": "54a029217bc993c4ac4ae26b9f0325d4ba575e9323693ea68c141bcfe0b9380e",
+      "paths": [
+        "cv-backend-core/app/services/decisao_aberta.py",
+        "infra/laboratorio/prova_censo_linha_de_base.py",
+        "cv-backend-core/app/services/mae_que_atende.py",
+        "cv-backend-core/app/services/credencial_do_produtor.py"
+      ],
+      "reexecuted_at": "2026-12-29",
+      "repo": "LICEU_6.0_CONSTRUTORA_VIRTUAL"
+    }
+  },
+  {
+    "id": "PRF-0732",
+    "mechanism": {
+      "attested_by": "GitHub Actions run 52578062239, job 162687413847, repositorio laverssiera/LICEU_6.0_CONSTRUTORA_VIRTUAL, head 07baa64, workflow credencial-prf-replay.yml: passo 'PRF-0662 os cinco produtores chegam com token' success",
+      "commit": "07baa6446642207743d9e61dc4d40015b48b9d36",
+      "content_hash": "54a029217bc993c4ac4ae26b9f0325d4ba575e9323693ea68c141bcfe0b9380e",
+      "paths": [
+        "cv-backend-core/app/services/decisao_aberta.py",
+        "infra/laboratorio/prova_censo_linha_de_base.py",
+        "cv-backend-core/app/services/mae_que_atende.py",
+        "cv-backend-core/app/services/credencial_do_produtor.py"
       ],
       "reexecuted_at": "2026-12-29",
       "repo": "LICEU_6.0_CONSTRUTORA_VIRTUAL"
