@@ -841,19 +841,6 @@
     }
   },
   {
-    "id": "PRF-0712",
-    "mechanism": {
-      "attested_by": "GitHub Actions run 52175118518, job 161339152942, repositorio laverssiera/liceu-protocol, head b451b46, workflow cc08-prf-replay.yml: passo 'PRF-0407 o SDK abre a decisao no CORE e nomeia a recusa' success (56/56 casos corretos)",
-      "commit": "b451b4626e25f1653528dd0525c4c7b8193ef3b8",
-      "content_hash": "fb1e925a993779bcc229468c451dbf26918a0d7f5ed9b120eaff5730285363f5",
-      "paths": [
-        "liceu_protocol/liceu_federation_sdk.py"
-      ],
-      "reexecuted_at": "2026-12-27",
-      "repo": "liceu-protocol"
-    }
-  },
-  {
     "id": "PRF-0715",
     "mechanism": {
       "attested_by": "GitHub Actions run 52289409624, job 161708960664, repositorio laverssiera/LICEU_6.0_CONSTRUTORA_VIRTUAL, head b25c48d, workflow cc08-prf-replay.yml: passo 'PRF-0602 fato sem epoca, os quatro casos da fase 2' success (4 passed, 16 deselected)",
@@ -1207,6 +1194,19 @@
       ],
       "reexecuted_at": "2026-12-30",
       "repo": "JURIDICO-TECH"
+    }
+  },
+  {
+    "id": "PRF-0741",
+    "mechanism": {
+      "attested_by": "GitHub Actions run 53072822617, job 164344068280, repositorio laverssiera/liceu-protocol, head 7eec2db, workflow cc08-prf-replay.yml: passo 'PRF-0407 o SDK abre a decisao no CORE e nomeia a recusa' success (56/56 casos corretos)",
+      "commit": "7eec2db539d70a840dead0b884eb4e19d3b95b84",
+      "content_hash": "81bbebb528ba9715f870d6cd73d6e91225166e56a514ed06cc657725005b1829",
+      "paths": [
+        "liceu_protocol/liceu_federation_sdk.py"
+      ],
+      "reexecuted_at": "2026-12-31",
+      "repo": "liceu-protocol"
     }
   }
 ]
