@@ -4,15 +4,15 @@
   "protocolo": {
     "origem": "https://github.com/laverssiera/liceu-protocol",
     "tag_publicada": {
-      "ref": "v0.39.0",
-      "commit": "3956dfbc8e89f6ac5a2eaa294fe1cdda84474b5d",
-      "commit_data": "2026-12-28T08:36:18-03:00",
+      "ref": "v0.39.1",
+      "commit": "4c7bc8d39832e3efed2c63d54326bfdd5facb3f6",
+      "commit_data": "2027-01-01T00:55:01-03:00",
       "versao": {
         "constitution": "1.18.0",
-        "conformance_kit": "0.39.0",
+        "conformance_kit": "0.39.1",
         "registry_checker": "1.18.0",
-        "federation_sdk": "0.9.0",
-        "package_date": "2026-12-28"
+        "federation_sdk": "0.9.1",
+        "package_date": "2026-12-31"
       },
       "event_registry_versao": "1.14.0",
       "particao": {
@@ -151,14 +151,14 @@
     },
     "main": {
       "ref": "main",
-      "commit": "3956dfbc8e89f6ac5a2eaa294fe1cdda84474b5d",
-      "commit_data": "2026-12-28T08:36:18-03:00",
+      "commit": "4c7bc8d39832e3efed2c63d54326bfdd5facb3f6",
+      "commit_data": "2027-01-01T00:55:01-03:00",
       "versao": {
         "constitution": "1.18.0",
-        "conformance_kit": "0.39.0",
+        "conformance_kit": "0.39.1",
         "registry_checker": "1.18.0",
-        "federation_sdk": "0.9.0",
-        "package_date": "2026-12-28"
+        "federation_sdk": "0.9.1",
+        "package_date": "2026-12-31"
       },
       "event_registry_versao": "1.14.0",
       "particao": {
