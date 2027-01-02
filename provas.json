@@ -841,20 +841,6 @@
     }
   },
   {
-    "id": "PRF-0715",
-    "mechanism": {
-      "attested_by": "GitHub Actions run 52289409624, job 161708960664, repositorio laverssiera/LICEU_6.0_CONSTRUTORA_VIRTUAL, head b25c48d, workflow cc08-prf-replay.yml: passo 'PRF-0602 fato sem epoca, os quatro casos da fase 2' success (4 passed, 16 deselected)",
-      "commit": "b25c48d40376624bdccd52a35076f367b52192a7",
-      "content_hash": "1e53f3b0991b9e2bda2410d37e4929f71f964414b1aeb83c67dff05ac9d09fbe",
-      "paths": [
-        "cv-backend-core/app/services/boundary_conformance.py",
-        "cv-backend-core/tests/test_boundary_conformance.py"
-      ],
-      "reexecuted_at": "2026-12-28",
-      "repo": "LICEU_6.0_CONSTRUTORA_VIRTUAL"
-    }
-  },
-  {
     "id": "PRF-0717",
     "mechanism": {
       "attested_by": "GitHub Actions run 52320520246, job 161813815107, repositorio laverssiera/Archimedes-ImobTech-LICEU-6.0-, head e912095, workflow cc08-prf-replay.yml: passo 'PRF-0482 a evidencia amarra a versao promovida' success (1 passed, 42 deselected)",
@@ -1207,6 +1193,20 @@
       ],
       "reexecuted_at": "2026-12-31",
       "repo": "liceu-protocol"
+    }
+  },
+  {
+    "id": "PRF-0742",
+    "mechanism": {
+      "attested_by": "GitHub Actions run 53213015661, job 164786047980, repositorio laverssiera/LICEU_6.0_CONSTRUTORA_VIRTUAL, head 3a4165d, workflow cc08-prf-replay.yml: passo 'PRF-0602 fato sem epoca, os quatro casos da fase 2' success (4 passed, 16 deselected)",
+      "commit": "3a4165dcdfc76d09222ffd399722eb833c63660d",
+      "content_hash": "90720cb8c69ebf0eca35a3b9d71f28b0773c9cf7e7c3c91e939fbfcef61e59e3",
+      "paths": [
+        "cv-backend-core/app/services/boundary_conformance.py",
+        "cv-backend-core/tests/test_boundary_conformance.py"
+      ],
+      "reexecuted_at": "2027-01-01",
+      "repo": "LICEU_6.0_CONSTRUTORA_VIRTUAL"
     }
   }
 ]
